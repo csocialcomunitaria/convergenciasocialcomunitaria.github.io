@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Favicon e Identidad de Pestaña Premium -->
+  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <title>Tips Educativo | Convergencia Social Comunitaria</title>
+  <meta name="description" content="En papá y mamá inicia la educación. Pautas y reflexiones para el desarrollo comunitario y familiar.">
+  
+  <!-- Tipografía Premium Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0C3C60',    /* Azul Marino */
+              gold: '#FFCB05',    /* Oro */
+              green: '#004a1f',   /* Verde Bosque del Logo */
+              dark: '#062134',
+              slate: '#475569',
+              light: '#F8FAFC',
+              white: '#FFFFFF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- --- ESTILOS DE INTERACCIÓN Y OPTIMIZACIÓN ÉLITE --- -->
+  <style>
+    body {
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+    
+    /* Estructura de líneas micrométricas de fondo */
+    .fine-lines {
+      background-image: linear-gradient(to right, rgba(12, 60, 96, 0.015) 1px, transparent 1px);
+      background-size: 120px 100%;
+    }
+
+    /* Animación suave para Dropdowns */
+    .dropdown-menu {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dropdown-trigger:hover .dropdown-menu {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* --- SISTEMA DE REVELACIÓN SCROLL CINEMÁTICO (ESTILO APPLE MAC) --- */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(40px) scale(0.94);
+      filter: blur(8px);
+      transition: 
+        opacity 1.4s cubic-bezier(0.15, 1, 0.3, 1), 
+        transform 1.6s cubic-bezier(0.15, 1, 0.3, 1), 
+        filter 1.2s cubic-bezier(0.15, 1, 0.3, 1);
+      will-change: transform, opacity, filter;
+    }
+    .reveal-item.active {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    .stagger-1 { transition-delay: 80ms; }
+
+    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN POR GPU) --- */
+    .js-magnetic {
+      display: inline-block;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+    .js-tilt {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .fine-lines {
+      will-change: transform;
+    }
+
+    /* --- ESTILOS DE SOPORTE PARA DESPLAZAMIENTO INERCIAL LENIS --- */
+    html.lenis {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+    .lenis.lenis-scrolling iframe {
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- Script del Core de Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+</head>
+<body class="font-sans text-brand-dark antialiased bg-white">
+
+  <!-- Retícula lineal fina de fondo -->
+  <div class="fixed inset-0 fine-lines pointer-events-none z-0"></div>
+
+  <!-- Header Institucional Premium (tips-educativo.html) - Adaptabilidad Calibrada -->
+  <header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-16 sm:h-20 lg:h-24 flex items-center justify-between">
+      
+      <!-- Logo Aislado Premium (Conector Magnético) -->
+      <a href="index.html" class="relative z-10 flex items-center js-magnetic">
+        <img class="h-10 sm:h-12 lg:h-16 w-auto object-contain transition-transform duration-300 hover:scale-105" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Logo Convergencia Social Comunitaria">
+      </a>
+      
+      <!-- Menú de Navegación Lineal Premium (Desktop - Conectores Magnéticos) -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="hover:text-brand-green transition-colors js-magnetic">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green transition-colors js-magnetic">PROPÓSITO</a>
+        <a href="actividades.html" class="hover:text-brand-green transition-colors js-magnetic">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="text-brand-navy border-b-2 border-brand-gold pb-1 transition-colors js-magnetic">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green transition-colors js-magnetic">QUIENES SOMOS</a>
+      </nav>
+
+      <!-- Botones de Acción Derecho (CTA Compacto Magnético + Hamburguesa) -->
+      <div class="relative z-10 flex items-center gap-2 sm:gap-4">
+        <a href="index.html#contacto" class="inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
+          CONTÁCTANOS
+        </a>
+        
+        <!-- Botón Menú Móvil -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-navy hover:text-brand-green focus:outline-none transition-colors js-magnetic" aria-label="Abrir Menú de Navegación">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cajón de Navegación Móvil -->
+    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-xl lg:hidden z-40 transition-all duration-300">
+      <nav class="flex flex-col p-5 space-y-3.5 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">PROPÓSITO</a>
+        <a href="actividades.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="text-brand-green border-l-2 border-brand-gold pl-3 py-0.5">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">QUIENES SOMOS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Section: Tips Educativo (Estructura y Proporciones Calibradas con Aparición) -->
+    <section class="pt-24 sm:pt-32 lg:pt-40 pb-20 sm:pb-28 bg-white relative border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-16 lg:gap-24 items-center">
+          
+          <!-- Bloque Informativo (Aparición Apple) -->
+          <div class="space-y-5 sm:space-y-6 reveal-item">
+            <h2 class="font-sans font-light text-brand-green tracking-tight leading-none text-2xl sm:text-3xl lg:text-[38px] xl:text-[44px]">
+              En papá y mamá inicia la educación!
+            </h2>
+            <div class="h-0.5 w-12 bg-brand-gold"></div>
+            <p class="font-body text-xs sm:text-sm text-slate-700 font-light leading-relaxed max-w-xl text-balance pt-1 sm:pt-2">
+              Pasa a los hijos y demás familiares, viene a la vecindad y después a toda la sociedad. No pongas culpas en los demás, eso sería fácil, pero no correcto.
+            </p>
+          </div>
+
+          <!-- Bloque de Imagen Destacada (Inclinación Física js-tilt) -->
+          <div class="space-y-5 sm:space-y-6 lg:border-l lg:border-slate-200 lg:pl-16 reveal-item stagger-1">
+            <div onclick="openGalleryAt(0)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-slate-100 aspect-square max-w-[280px] sm:max-w-md mx-auto bg-slate-50 cursor-zoom-in group js-tilt">
+              <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_78a81f2eae3d4b10ae6e9d8300a13e01~mv2.jpg" alt="Educación Familiar">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal de Apple para Pantalla Completa (Responsive Calibrado) -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 backdrop-blur-2xl opacity-0 pointer-events-none transition-all duration-300">
+    
+    <!-- Botón Cerrar -->
+    <button onclick="closeLightbox()" class="absolute top-4 right-4 text-white hover:text-brand-gold transition-colors p-3.5 z-[110]" aria-label="Cerrar">
+      <svg class="w-6 h-6 sm:w-8 sm:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+
+    <!-- Contenedor de Medios Centrales -->
+    <div class="max-w-[90vw] sm:max-w-[85vw] max-h-[75vh] sm:max-h-[80vh] p-1.5 sm:p-2 bg-white/5 border border-white/10 shadow-2xl rounded-xl sm:rounded-2xl relative overflow-hidden flex items-center justify-center z-[105]">
+      <img id="lightbox-img" class="max-w-full max-h-[70vh] sm:max-h-[75vh] object-contain rounded-lg sm:rounded-xl shadow-lg" src="" alt="Vista ampliada">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-white py-12 sm:py-16 relative z-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img class="h-10 w-auto" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Convergencia Social Comunitaria Emblema">
+          <p class="text-[10px] sm:text-xs font-mono text-brand-slate">
+            &copy; 2026 CONVERGENCIA SOCIAL COMUNITARIA. Santo Domingo, República Dominicana.
+          </p>
+        </div>
+        
+        <!-- Redes Sociales Exactas -->
+        <div class="flex gap-2">
+          <a href="https://web.facebook.com/pages/category/Community/Convergencia-Social-Comunitaria-203738539643915/?_rdc=1&_rdr" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Facebook">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+          </a>
+          <a href="https://twitter.com/yovannymelocc" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Twitter">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 3.778 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/yovanny_melo/" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Instagram">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.79.073 7.144.014 8.421 0 8.829 0 12c0 3.27.014 3.679.073 4.957.2 4.353 2.622 6.871 6.98 7.07 1.28.058 1.688.072 4.947.072 3.26 0 3.668-.014 4.948-.072 4.354-.2 6.872-2.718 7.07-7.07.058-1.278.072-1.686.072-4.947 0-3.26-.014-3.668-.072-4.948-.2-4.354-2.717-6.872-7.07-7.07C15.668.014 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT MOTOR DE ANIMACIÓN, INTERACTIVIDAD MÓVIL Y AOS CON LENIS INTEGRADO -->
+  <script>
+    // Registro para la imagen única de esta sección
+    const galleryItems = [
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_78a81f2eae3d4b10ae6e9d8300a13e01~mv2.jpg' }
+    ];
+
+    const lightboxModal = document.getElementById("lightbox-modal");
+    const lightboxImg = document.getElementById("lightbox-img");
+
+    function openGalleryAt(index) {
+      lightboxImg.src = galleryItems[index].src;
+      lightboxModal.classList.remove("opacity-0", "pointer-events-none");
+      lightboxModal.classList.add("opacity-100", "pointer-events-auto");
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.remove("opacity-100", "pointer-events-auto");
+      lightboxModal.classList.add("opacity-0", "pointer-events-none");
+    }
+
+    // Cerrar Lightbox con teclado
+    document.addEventListener("keydown", function(e) {
+      if (e.key === "Escape" && !lightboxModal.classList.contains("pointer-events-none")) {
+        closeLightbox();
+      }
+    });
+
+    // Cerrar haciendo clic afuera
+    lightboxModal.addEventListener("click", function(e) {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    // CONTROL DE INTERACTIVIDAD Y DESPLAZAMIENTO INERCIAL
+    document.addEventListener("DOMContentLoaded", function () {
+      
+      // ==========================================
+      // 1. REPRODUCIR SMOOTH SCROLL (LENIS)
+      // ==========================================
+      // Se carga la dependencia Lenis dinámicamente para no pausar el renderizado inicial
+      const script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js';
+      script.onload = () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          direction: 'vertical',
+          gestureDirection: 'vertical',
+          smooth: true,
+          mouseMultiplier: 1,
+          smoothTouch: false,
+          touchMultiplier: 2,
+          infinite: false,
+        });
+
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // Conectar eventos Parallax al motor de scroll de Lenis (Solo Desktop)
+        if (isDesktop) {
+          lenis.on('scroll', (e) => {
+            const scrolled = e.scroll;
+            document.querySelector('.fine-lines').style.transform = `translate3d(0, ${scrolled * 0.05}px, 0)`;
+          });
+        }
+      };
+      document.head.appendChild(script);
+
+      // ==========================================
+      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL
+      // ==========================================
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+        } else {
+          closeMobileMenu();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+          closeMobileMenu();
+        }
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      }
+
+      // ==========================================
+      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (DESKTOP ONLY)
+      // ==========================================
+      const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      if (isDesktop) {
+        
+        // A. EFECTO MAGNÉTICO
+        const magneticElements = document.querySelectorAll('.js-magnetic');
+        
+        magneticElements.forEach(el => {
+          el.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            this.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+          });
+
+          el.addEventListener('mouseleave', function () {
+            this.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+
+        // B. EFECTO TILT 3D
+        const tiltCards = document.querySelectorAll('.js-tilt');
+        
+        tiltCards.forEach(card => {
+          card.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            
+            const rotateX = ((yc - y) / yc) * 6;
+            const rotateY = ((x - xc) / xc) * 6;
+            
+            this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.02, 1.015)`;
+            this.style.boxShadow = '0 20px 45px rgba(6, 33, 52, 0.08)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            this.style.boxShadow = '';
+          });
+        });
+      }
+
+      // ==========================================
+      // 4. MOTOR DE APARICIÓN ATMOSFÉRICA (APPLE SCROLL REVEAL)
+      // ==========================================
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.03
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      const targets = document.querySelectorAll(".reveal-item");
+      targets.forEach(target => {
+        observer.observe(target);
+      });
+    });
+  </script>
+
+</body>
+</html>

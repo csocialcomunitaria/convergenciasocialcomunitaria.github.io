@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Actividades Recientes | Convergencia Social Comunitaria</title>
+  <!-- Favicon e Identidad de Pestaña Premium -->
+  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <meta name="description" content="Explora las actividades, encuentros comunitarios y presencia social de la Convergencia Social Comunitaria.">
+  
+  <!-- Tipografía Premium Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0C3C60',    /* Azul Marino */
+              gold: '#FFCB05',    /* Oro */
+              green: '#004a1f',   /* Verde Bosque del Logo */
+              dark: '#062134',
+              slate: '#475569',
+              light: '#F8FAFC',
+              white: '#FFFFFF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- --- ESTILOS DE INTERACCIÓN Y OPTIMIZACIÓN ÉLITE --- -->
+  <style>
+    body {
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+    
+    /* Estructura de líneas micrométricas de fondo */
+    .fine-lines {
+      background-image: linear-gradient(to right, rgba(12, 60, 96, 0.015) 1px, transparent 1px);
+      background-size: 120px 100%;
+    }
+
+    /* Degradado inercial para fundir la imagen de las manos de forma suave y limpia */
+    .hands-mask {
+      background: linear-gradient(90deg, 
+        #FFFFFF 0%, 
+        #FFFFFF 30%, 
+        rgba(255, 255, 255, 0.8) 60%, 
+        transparent 100%
+      );
+    }
+
+    @media (max-width: 1024px) {
+      .hands-mask {
+        background: linear-gradient(180deg, 
+          rgba(255, 255, 255, 0.98) 0%, 
+          rgba(255, 255, 255, 0.8) 60%, 
+          rgba(255, 255, 255, 0.3) 100%
+        );
+      }
+    }
+
+    /* Animación suave para Dropdowns */
+    .dropdown-menu {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dropdown-trigger:hover .dropdown-menu {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    /* --- SISTEMA DE REVELACIÓN SCROLL CINEMÁTICO (ESTILO APPLE MAC) --- */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(40px) scale(0.94);
+      filter: blur(8px);
+      transition: 
+        opacity 1.4s cubic-bezier(0.15, 1, 0.3, 1), 
+        transform 1.6s cubic-bezier(0.15, 1, 0.3, 1), 
+        filter 1.2s cubic-bezier(0.15, 1, 0.3, 1);
+      will-change: transform, opacity, filter;
+    }
+    .reveal-item.active {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    .stagger-1 { transition-delay: 80ms; }
+
+    /* Botón de control de estilo vidrio líquido de Apple para navegación y reproducción */
+    .glass-nav-btn {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(16px) saturate(140%);
+      -webkit-backdrop-filter: blur(16px) saturate(140%);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.2), 0 10px 25px rgba(0,0,0,0.15);
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .glass-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+      border-color: rgba(255, 255, 255, 0.4);
+      transform: scale(1.08);
+    }
+
+    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN POR GPU) --- */
+    .js-magnetic {
+      display: inline-block;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+    .js-tilt {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .fine-lines {
+      will-change: transform;
+    }
+
+    /* --- ESTILOS DE SOPORTE PARA DESPLAZAMIENTO INERCIAL LENIS --- */
+    html.lenis {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+    .lenis.lenis-scrolling iframe {
+      pointer-events: none;
+    }
+  </style>
+
+  <!-- Script del Core de Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+</head>
+<body class="font-sans text-brand-dark antialiased bg-white">
+
+  <!-- Retícula lineal fina de fondo -->
+  <div class="fixed inset-0 fine-lines pointer-events-none z-0"></div>
+
+  <!-- Header Institucional Premium (actividades.html) - Adaptabilidad Calibrada -->
+  <header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-16 sm:h-20 lg:h-24 flex items-center justify-between">
+      
+      <!-- Logo Aislado Premium (Conector Magnético) -->
+      <a href="index.html" class="relative z-10 flex items-center js-magnetic">
+        <img class="h-10 sm:h-12 lg:h-16 w-auto object-contain transition-transform duration-300 hover:scale-105" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Logo Convergencia Social Comunitaria">
+      </a>
+      
+      <!-- Menú de Navegación Lineal Premium (Desktop - Conectores Magnéticos) -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="hover:text-brand-green transition-colors js-magnetic">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green transition-colors js-magnetic">PROPÓSITO</a>
+        <a href="actividades.html" class="text-brand-navy border-b-2 border-brand-gold pb-1 transition-colors js-magnetic">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="hover:text-brand-green transition-colors js-magnetic">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green transition-colors js-magnetic">QUIENES SOMOS</a>
+      </nav>
+
+      <!-- Botones de Acción Derecho (CTA + Hamburguesa) -->
+      <div class="relative z-10 flex items-center gap-2 sm:gap-4">
+        <a href="index.html#contacto" class="inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
+          CONTÁCTANOS
+        </a>
+        
+        <!-- Botón Menú Móvil -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-navy hover:text-brand-green focus:outline-none transition-colors js-magnetic" aria-label="Abrir Menú de Navegación">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cajón de Navegación Móvil -->
+    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-xl lg:hidden z-40 transition-all duration-300">
+      <nav class="flex flex-col p-5 space-y-3.5 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">PROPÓSITO</a>
+        <a href="actividades.html" class="text-brand-green border-l-2 border-brand-gold pl-3 py-0.5">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">QUIENES SOMOS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Section: Bitácora de Actividades (Paddings y espaciados optimizados) -->
+    <section class="py-16 sm:py-24 bg-white relative">
+      <div class="max-w-5xl mx-auto px-6 lg:px-12 relative">
+        
+        <!-- Encabezado de Sección Directo de Escala de Lujo -->
+        <div class="mb-12 sm:mb-16 lg:mb-24 text-left border-l-2 border-brand-gold pl-4 sm:pl-6 reveal-item active">
+          <h2 class="font-sans font-light text-brand-green tracking-tight leading-none text-2xl sm:text-3xl lg:text-[38px] xl:text-[44px]">
+            ACTIVIDADES RECIENTES
+          </h2>
+        </div>
+
+        <!-- Línea Física de Tiempo -->
+        <div class="absolute left-6 lg:left-1/2 top-32 sm:top-48 bottom-0 w-px bg-slate-100 z-0 hidden sm:block"></div>
+
+        <!-- Densidad vertical unificada (gap space-y-12 en móviles, space-y-28 en desktop) -->
+        <div class="space-y-12 sm:space-y-24 lg:space-y-28 relative z-10">
+
+          <!-- Actividad 1: Entrevista "Aquí se dice to" (Inclinación física js-tilt) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 1</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                ENTREVISTA A YOVANNY MELO GUEVARA EN AQUÍ SE DICE TO.
+              </h3>
+            </div>
+            
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <div class="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-slate-950 group cursor-pointer js-tilt">
+                <!-- Reproductor de Video en Directo -->
+                <iframe id="video-act-1" class="w-full h-full object-cover" src="https://www.youtube.com/embed/ol5LA20rnW4?enablejsapi=1" title="Entrevista Yovanny Melo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <!-- Botón de expansión a pantalla completa -->
+                <button onclick="window.open('https://www.youtube.com/watch?v=ol5LA20rnW4', '_blank')" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 p-2 sm:p-2.5 rounded-lg bg-black/60 text-white hover:bg-brand-gold hover:text-brand-navy transition-colors shadow-md" aria-label="Expandir Video">
+                  <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 20v-4m0 4h4m-4 0l5-5m11 5h-4m4 0v-4m0 4l-5-5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 2: Galería de Diapositivas -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 2</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug">
+                Encuentros y Gestiones Comunitarias
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-brand-light aspect-[4/3] group js-tilt">
+                <div id="carousel-container" class="w-full h-full relative">
+                  <!-- Slide 1 (Index 0 en la galería global) -->
+                  <img onclick="openGalleryAt(0)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_71e5a5a52ca74208867b5f48821e5c5e~mv2.jpg" alt="Encuentro 1">
+                  <!-- Slide 2 (Index 1 en la galería global) -->
+                  <img onclick="openGalleryAt(1)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_22976911593b486fbae99109d2cf4914~mv2.jpg" alt="Encuentro 2">
+                  <!-- Slide 3 (Index 2 en la galería global) -->
+                  <img onclick="openGalleryAt(2)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_32753a93ca0544cf9e2f20a5193d8b23~mv2.jpg" alt="Encuentro 3">
+                </div>
+                <!-- Controles del Carrusel de la Sección -->
+                <div class="absolute bottom-3 sm:bottom-4 inset-x-0 flex justify-center gap-1.5 sm:gap-2 z-20">
+                  <button onclick="setSlide(0)" class="carousel-bullet w-2.5 h-2.5 rounded-full bg-white/80 shadow"></button>
+                  <button onclick="setSlide(1)" class="carousel-bullet w-2.5 h-2.5 rounded-full bg-white/40 shadow"></button>
+                  <button onclick="setSlide(2)" class="carousel-bullet w-2.5 h-2.5 rounded-full bg-white/40 shadow"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 3: Andrés Navarro -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 3</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                ESCUCHANDO LA PROPUESTA PARA ALCALDE DEL D.N. DEL ARQUITECTO ANDRÉS NAVARRO, LA CUAL NOS PARECIÓ MUY INTERESANTE.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 3 (js-tilt asignado) -->
+              <div onclick="openGalleryAt(3)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_667d61e2944f4797b89e71cb225e2eac~mv2.jpg" alt="Reunión con Andrés Navarro">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 4: Haras Nacionales -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 4</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                YOVANNY MELO PRESIDENTE DE LA ASOCIACIÓN DE PARCELEROS HACIENDO RECORRIDO POR HARAS NACIONALES, SANTO DOMINGO NORTE.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <div class="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-slate-950 group cursor-pointer js-tilt">
+                <iframe id="video-act-2" class="w-full h-full object-cover" src="https://www.youtube.com/embed/fS3np6LPreo?enablejsapi=1" title="Haras Nacionales" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <!-- Expansión a YouTube -->
+                <button onclick="window.open('https://www.youtube.com/watch?v=fS3np6LPreo', '_blank')" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 p-2 sm:p-2.5 rounded-lg bg-black/60 text-white hover:bg-brand-gold hover:text-brand-navy transition-colors shadow-md" aria-label="Expandir Video">
+                  <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 20v-4m0 4h4m-4 0l5-5m11 5h-4m4 0v-4m0 4l-5-5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 5: Vocero Abel Martínez -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 5</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                YOVANNY MELO GUEVARA VOCERO COMUNITARIO DE ABEL MARTINEZ ENTREVISTA COMPLETA.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <div class="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-slate-950 group cursor-pointer js-tilt">
+                <iframe id="video-act-3" class="w-full h-full object-cover" src="https://www.youtube.com/embed/Mtr3emVtBBw?enablejsapi=1" title="Vocero Abel Martinez" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <!-- Expansión a YouTube -->
+                <button onclick="window.open('https://www.youtube.com/watch?v=Mtr3emVtBBw', '_blank')" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 p-2 sm:p-2.5 rounded-lg bg-black/60 text-white hover:bg-brand-gold hover:text-brand-navy transition-colors shadow-md" aria-label="Expandir Video">
+                  <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 20v-4m0 4h4m-4 0l5-5m11 5h-4m4 0v-4m0 4l-5-5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 6: Apoyo UASD (Fotografía Pura) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 6</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                CONVERGENCIA SOCIAL COMUNITARIA EN APOYO AL PRÓXIMO RECTOR DE LA UNIVERSIDAD AUTÓNOMA DE SANTO DOMINGO (UASD).
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 4 -->
+              <div onclick="openGalleryAt(4)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_acf1aa7d4e584b66a2daca1408572dd9~mv2.jpeg" alt="Apoyo Rector UASD">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 7: Equipo UASD Dr. Asjana -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 7</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Equipo Convergencia Social Comunitaria junto al próximo Rector de la UASD el Dr. Asjana.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 5 -->
+              <div onclick="openGalleryAt(5)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_a6c04fc9241444cda71b4c5a224fc5a7~mv2.jpg" alt="Equipo UASD Dr Asjana">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 8: Diálogo con Dirigentes -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 8</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Encuentro y Diálogo con Dirigentes Comunitarios de Base.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 6 -->
+              <div onclick="openGalleryAt(6)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_53a9b548f4a049c3ab1132e6bcc5c130~mv2.jpg" alt="Encuentro Comunitario">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 9: Asamblea Comunitaria Santiago -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 9</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea Comunitaria Región Cibao, En Santiago de los Caballeros.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 7 -->
+              <div onclick="openGalleryAt(7)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_af7e116b11e14e8bab935ec885e3896f~mv2.jpg" alt="Asamblea Santiago">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 10: Asamblea Nacional 2013 -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 10</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea Nacional de Dirigentes Comunitarios de Evaluación Plan de trabajo 2013.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 8 -->
+              <div onclick="openGalleryAt(8)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_c54e7ea45d894de7930691663beecde9~mv2.jpg" alt="Asamblea Nacional 2013">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 11: Planificación Estratégica -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 11</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Planificación de Estrategia Social Comunitaria y Acciones de Base.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 9 -->
+              <div onclick="openGalleryAt(9)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_72a79f2e79b04f62a1c4a74edbde4816~mv2.jpg" alt="Planificación">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 12: Rueda de Prensa Logros -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 12</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Rueda de Prensa anunciando al país logros de beneficio a las comunidades en el área social.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 10 -->
+              <div onclick="openGalleryAt(10)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_62307ccc9d1140f591c54e3a42c6302c~mv2.jpg" alt="Rueda de Prensa Logros">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 13: Apoyo Carlos Julio Feliz -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 13</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea de apoyo al comunicador Carlos Julio Feliz.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 11 -->
+              <div onclick="openGalleryAt(11)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_6bbe88d715ea4d41a6b251b7fb301b88~mv2.jpg" alt="Carlos Julio Feliz">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 14: Reunión de Coordinación -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 14</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Reunión de Coordinación de Líderes Sociales del Sur Profundo.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 12 -->
+              <div onclick="openGalleryAt(12)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_7dfc73aaf73f41d5919b6c5a4d155609~mv2.jpg" alt="Coordinacion Sur">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 15: Encuentros Regionales -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 15</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Encuentros en las Provincias del Sur y Articulación de Proyectos.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 13 -->
+              <div onclick="openGalleryAt(13)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_3ed8e55f9dee4904b460e5cfaaba7b6a~mv2.jpg" alt="Encuentros Sur">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 16: Donación Casa de Convergencia -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 16</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Exposición de Carlos Julio Feliz and donación de Franklin Ferreira de la casa de convergencia.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 14 -->
+              <div onclick="openGalleryAt(14)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_45d89f4dbb9e4f5cb55b8ba120651f31~mv2.jpg" alt="Exposicion Donacion">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 17: Evaluación Nacional 2011 -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 17</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Evaluación Nacional del plan año 2011 y Proyección de Objetivos.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 15 -->
+              <div onclick="openGalleryAt(15)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_a36b0ccde4924d1d8becedf7769022d6~mv2.jpg" alt="Evaluacion 2011">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 18: Creación de Jóvenes Comunitarios -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 18</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Creación de Jóvenes Comunitarios de Convergencia para el relevo generacional.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 16 -->
+              <div onclick="openGalleryAt(16)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_46560e2f7a26462aa47ab20b763ab9fa~mv2.jpg" alt="Jovenes Comunitarios">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 19: Diversas Actividades Carlos Julio -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 19</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Diversas Actividades de vinculación con Carlos Julio Feliz.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 17 -->
+              <div onclick="openGalleryAt(17)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_f5fab54dabca45d1b75808ea539b76ff~mv2.jpg" alt="Diversas Actividades">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 20: Apoyo Visitas Sorpresa -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 20</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Rueda de Prensa para apoyar las visitas sorpresa en favor de pequeños y medianos Productores.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 18 -->
+              <div onclick="openGalleryAt(18)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_e55d021d0ce34417ac8ce73eb4c938e7~mv2.jpg" alt="Rueda de Prensa Visitas Sorpresa">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 21: Candidatura Danilo Medina (Foto 1) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 21</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea de líderes comunitarios de apoyo a la Candidatura Presidencial de Danilo Medina (Firma de Compromiso).
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 19 -->
+              <div onclick="openGalleryAt(19)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_ee2b441df6be4cbe9baceb165a8b4b89~mv2_d_1600_1200_s_2.jpg" alt="Apoyo Danilo Medina 1">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 22: Candidatura Danilo Medina (Foto 2) -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 22</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea de líderes comunitarios en Apoyo Presidencial (Vista General de Plenaria).
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 20 -->
+              <div onclick="openGalleryAt(20)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_540b9365e0e846358bae1b4ec55370aa~mv2_d_1600_1200_s_2.jpg" alt="Apoyo Danilo Medina 2">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 23: Recepción Roberto Salcedo -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 23</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Recibiendo en la casa Nacional de Convergencia a Roberto Salcedo.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 21 -->
+              <div onclick="openGalleryAt(21)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_88737fd2efe74691b7b15a75239c2638~mv2.jpg" alt="Roberto Salcedo">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 24: Reunión Antonio Isa Conde -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 24</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Antonio Isa Conde reunido con lideres comunitarios de la provincia Sánchez Ramírez.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 22 -->
+              <div onclick="openGalleryAt(22)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_edfeacfc956f459da8e1ba0df7bc01d4~mv2.jpg" alt="Antonio Isa Conde">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 25: Tribunal de la Tarde -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 25</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Entrevista de posicionamiento institucional en el programa "Tribunal de la tarde".
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 23 -->
+              <div onclick="openGalleryAt(23)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_4604414669194dc58987e9511b5c2292~mv2.jpg" alt="Tribunal de la Tarde">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 26: Organización Sánchez Ramírez -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 26</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Organizando la estructura local de Convergencia en la provincia de Sánchez Ramírez.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 24 -->
+              <div onclick="openGalleryAt(24)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_f5f3ed180b4564b14b0f510105b8c1206~mv2.jpg" alt="Organizacion Sanchez Ramirez" onerror="this.src='https://static.wixstatic.com/media/ab160d_5f3ed180b4564b14b0f510105b8c1206~mv2.jpg'">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 27: Peralvillo Monte Plata -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 27</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Organizando la presencia y proyectos de convergencia en Peralvillo Monte Plata.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 25 -->
+              <div onclick="openGalleryAt(25)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_29a6a5e5911e4b6fafe8a2e0bbd39c92~mv2.jpg" alt="Peralvillo Monte Plata">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 28: Agricultores Santa Ana, Cotui -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 28</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Con la Asociación de Agricultores Santa Ana, Cotuí.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 26 -->
+              <div onclick="openGalleryAt(26)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_2bc122e5413e447fb2a11c8a01226318~mv2.jpeg" alt="Agricultores Cotui">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 29: Trabajo de Campo Agrario -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 29</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Trabajo de Campo directo con Agricultores y Productores locales.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 27 -->
+              <div onclick="openGalleryAt(27)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_151f39b997ab467a88015d3f2271a687~mv2.jpeg" alt="Trabajo Agrario">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 30: 49 Coordinadores DN -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 30</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Asamblea Comunitaria de Coordinación General con los 49 Coordinadores de Convergencia en el Distrito Nacional.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 28 -->
+              <div onclick="openGalleryAt(28)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_8fb2b77fefd5473585b877f3aea853ae~mv2.jpeg" alt="49 Coordinadores">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 31: Programa Una Razón Social -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 31</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Participación y propuesta social en el Programa "Una Razón Social".
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 29 -->
+              <div onclick="openGalleryAt(29)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_69d26a7827fc40c296db11c86914da3e~mv2.jpeg" alt="Una Razon Social">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 32: Alcalde Juan Esteban -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 32</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Encuentro con el Alcalde de Juan Esteban y Líderes Comunitarios de Barahona.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 30 -->
+              <div onclick="openGalleryAt(30)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_ee318c3197864856b0ae12c0699f52f8~mv2.jpeg" alt="Juan Esteban Barahona">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 33: Coordinación de Enlace -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 33</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Reunión de Enlace de Coordinación Comunitaria con Delegados Nacionales.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 31 -->
+              <div onclick="openGalleryAt(31)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_c5753bebddc347f9aae484aea141f8e0~mv2.jpeg" alt="Enlace Coordinacion">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 34: Coordinador de Azua -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 34</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Encuentro con el Coordinador Provincial de Convergencia en Azua.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 32 -->
+              <div onclick="openGalleryAt(32)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[3/4] max-w-[240px] sm:max-w-xs mx-auto bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_444123667c0a4dbabdf6af81ff79c470~mv2.jpeg" alt="Coordinador Azua">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 35: Cooperativa de Larimar -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:text-right lg:pr-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 35</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                Encuentro de Diálogo y Desarrollo con el Presidente de la Cooperativa de Larimar, Barahona.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:pl-12">
+              <!-- Click abre el Lightbox index 33 -->
+              <div onclick="openGalleryAt(33)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_18f8ba2ad5c645b0a1a37c4f955fd435~mv2.jpeg" alt="Cooperativa Larimar">
+              </div>
+            </div>
+          </div>
+
+          <!-- Actividad 36: Conuquito Los Mellitos -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
+            <div class="lg:col-span-6 lg:order-2 lg:pl-12">
+              <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 36</span>
+              <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
+                En mi Conuquito, Los Mellitos.
+              </h3>
+            </div>
+
+            <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
+
+            <div class="lg:col-span-6 lg:order-1 lg:pr-12">
+              <!-- Click abre el Lightbox index 34 -->
+              <div onclick="openGalleryAt(34)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-[4/3] bg-slate-50 cursor-zoom-in js-tilt">
+                <img loading="lazy" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_7d1b761cca0241a6871fc3aeb13738d5~mv2_d_1280_1280_s_2.jpeg" alt="Conuquito Los Mellitos">
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal de Apple para Pantalla Completa Combinado de Imágenes (Responsive Calibrado) -->
+  <div id="lightbox-modal" class="fixed inset-0 z-[100] flex items-center justify-center bg-black/95 backdrop-blur-2xl opacity-0 pointer-events-none transition-all duration-300">
+    
+    <!-- Botón Cerrar (Más grande y accesible al tacto en móvil) -->
+    <button onclick="closeLightbox()" class="absolute top-4 right-4 text-white hover:text-brand-gold transition-colors p-3.5 z-[110]" aria-label="Cerrar">
+      <svg class="w-6 h-6 sm:w-8 sm:h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+
+    <!-- Flecha Izquierda -->
+    <button onclick="prevMedia()" class="absolute left-3 sm:left-8 w-11 h-11 sm:w-14 sm:h-14 rounded-full glass-nav-btn flex items-center justify-center text-white z-[110]" aria-label="Anterior">
+      <svg class="w-5 h-5 sm:w-6 sm:h-6 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+    </button>
+
+    <!-- Contenedor de Medios Centrales -->
+    <div class="max-w-[90vw] sm:max-w-[85vw] max-h-[75vh] sm:max-h-[80vh] p-1.5 sm:p-2 bg-white/5 border border-white/10 shadow-2xl rounded-xl sm:rounded-2xl relative overflow-hidden flex items-center justify-center z-[105]">
+      <!-- Nodo de Imagen -->
+      <img id="lightbox-img" class="max-w-full max-h-[70vh] sm:max-h-[75vh] object-contain rounded-lg sm:rounded-xl shadow-lg" src="" alt="Vista ampliada">
+    </div>
+
+    <!-- Flecha Derecha -->
+    <button onclick="nextMedia()" class="absolute right-3 sm:right-8 w-11 h-11 sm:w-14 sm:h-14 rounded-full glass-nav-btn flex items-center justify-center text-white z-[110]" aria-label="Siguiente">
+      <svg class="w-5 h-5 sm:w-6 sm:h-6 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-white py-12 sm:py-16 relative z-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img class="h-10 w-auto" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Convergencia Social Comunitaria Emblema">
+          <p class="text-[10px] sm:text-xs font-mono text-brand-slate">
+            &copy; 2026 CONVERGENCIA SOCIAL COMUNITARIA. Santo Domingo, República Dominicana.
+          </p>
+        </div>
+        
+        <!-- Redes Sociales Exactas -->
+        <div class="flex gap-2">
+          <a href="https://web.facebook.com/pages/category/Community/Convergencia-Social-Comunitaria-203738539643915/?_rdc=1&_rdr" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Facebook">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+          </a>
+          <a href="https://twitter.com/yovannymelocc" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Twitter">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 3.778 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/yovanny_melo/" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Instagram">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.79.073 7.144.014 8.421 0 8.829 0 12c0 3.27.014 3.679.073 4.957.2 4.353 2.622 6.871 6.98 7.07 1.28.058 1.688.072 4.947.072 3.26 0 3.668-.014 4.948-.072 4.354-.2 6.872-2.718 7.07-7.07.058-1.278.072-1.686.072-4.947 0-3.26-.014-3.668-.072-4.948-.2-4.354-2.717-6.872-7.07-7.07C15.668.014 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT CARRUSEL DE IMÁGENES NATIVO, MOTOR DE ANIMACIÓN, INTERACTIVIDAD MÓVIL Y AOS CON LENIS INTEGRADO -->
+  <script>
+    // Configuración del carrusel de la Actividad 2
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".carousel-slide");
+    const bullets = document.querySelectorAll(".carousel-bullet");
+
+    function setSlide(index) {
+      slides.forEach((slide, i) => {
+        if (i === index) {
+          slide.classList.remove("opacity-0");
+          slide.classList.add("opacity-100");
+          bullets[i].classList.remove("bg-white/40");
+          bullets[i].classList.add("bg-white/80");
+        } else {
+          slide.classList.remove("opacity-100");
+          slide.classList.add("opacity-0");
+          bullets[i].classList.remove("bg-white/80");
+          bullets[i].classList.add("bg-white/40");
+        }
+      });
+      currentSlide = index;
+    }
+
+    // Rotación automática del carrusel cada 4 segundos
+    setInterval(() => {
+      let next = (currentSlide + 1) % slides.length;
+      setSlide(next);
+    }, 4000);
+
+    // SISTEMA UNIFICADO DE GALERÍA LIGHTBOX
+    const galleryItems = [
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_71e5a5a52ca74208867b5f48821e5c5e~mv2.jpg' },                      // Actividad 2 - Slide 1 (Index 0)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_22976911593b486fbae99109d2cf4914~mv2.jpg' },                      // Actividad 2 - Slide 2 (Index 1)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_32753a93ca0544cf9e2f20a5193d8b23~mv2.jpg' },                      // Actividad 2 - Slide 3 (Index 2)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_667d61e2944f4797b89e71cb225e2eac~mv2.jpg' },                      // Actividad 3 (Index 3)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_acf1aa7d4e584b66a2daca1408572dd9~mv2.jpeg' },                    // Actividad 6 (Index 4)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_a6c04fc9241444cda71b4c5a224fc5a7~mv2.jpg' },                      // Actividad 7 (Index 5)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_53a9b548f4a049c3ab1132e6bcc5c130~mv2.jpg' },                      // Actividad 8 (Index 6)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_af7e116b11e14e8bab935ec885e3896f~mv2.jpg' },                      // Actividad 9 (Index 7)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_c54e7ea45d894de7930691663beecde9~mv2.jpg' },                      // Actividad 10 (Index 8)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_72a79f2e79b04f62a1c4a74edbde4816~mv2.jpg' },                      // Actividad 11 (Index 9)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_62307ccc9d1140f591c54e3a42c6302c~mv2.jpg' },                      // Actividad 12 (Index 10)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_6bbe88d715ea4d41a6b251b7fb301b88~mv2.jpg' },                      // Actividad 13 (Index 11)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_7dfc73aaf73f41d5919b6c5a4d155609~mv2.jpg' },                      // Actividad 14 (Index 12)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_3ed8e55f9dee4904b460e5cfaaba7b6a~mv2.jpg' },                      // Actividad 15 (Index 13)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_45d89f4dbb9e4f5cb55b8ba120651f31~mv2.jpg' },                      // Actividad 16 (Index 14)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_a36b0ccde4924d1d8becedf7769022d6~mv2.jpg' },                      // Actividad 17 (Index 15)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_46560e2f7a26462aa47ab20b763ab9fa~mv2.jpg' },                      // Actividad 18 (Index 16)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_f5fab54dabca45d1b75808ea539b76ff~mv2.jpg' },                      // Actividad 19 (Index 17)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_e55d021d0ce34417ac8ce73eb4c938e7~mv2.jpg' },                      // Actividad 20 (Index 18)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_ee2b441df6be4cbe9baceb165a8b4b89~mv2_d_1600_1200_s_2.jpg' },         // Actividad 21 (Index 19)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_540b9365e0e846358bae1b4ec55370aa~mv2_d_1600_1200_s_2.jpg' },         // Actividad 22 (Index 20)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_88737fd2efe74691b7b15a75239c2638~mv2.jpg' },                      // Actividad 23 (Index 21)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_edfeacfc956f459da8e1ba0df7bc01d4~mv2.jpg' },                      // Actividad 24 (Index 22)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_4604414669194dc58987e9511b5c2292~mv2.jpg' },                      // Actividad 25 (Index 23)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_f5f3ed180b4564b14b0f510105b8c1206~mv2.jpg' },                      // Actividad 26 (Index 24)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_29a6a5e5911e4b6fafe8a2e0bbd39c92~mv2.jpg' },                      // Actividad 27 (Index 25)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_2bc122e5413e447fb2a11c8a01226318~mv2.jpeg' },                     // Actividad 28 (Index 26)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_151f39b997ab467a88015d3f2271a687~mv2.jpeg' },                     // Actividad 29 (Index 27)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_8fb2b77fefd5473585b877f3aea853ae~mv2.jpeg' },                     // Actividad 30 (Index 28)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_69d26a7827fc40c296db11c86914da3e~mv2.jpeg' },                     // Actividad 31 (Index 29)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_ee318c3197864856b0ae12c0699f52f8~mv2.jpeg' },                     // Actividad 32 (Index 30)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_c5753bebddc347f9aae484aea141f8e0~mv2.jpeg' },                     // Actividad 33 (Index 31)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_444123667c0a4dbabdf6af81ff79c470~mv2.jpeg' },                     // Actividad 34 (Index 32)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_18f8ba2ad5c645b0a1a37c4f955fd435~mv2.jpeg' },                     // Actividad 35 (Index 33)
+      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_7d1b761cca0241a6871fc3aeb13738d5~mv2_d_1280_1280_s_2.jpeg' },        // Actividad 36 (Index 34)
+    ];
+
+    let currentGalleryIndex = 0;
+    const lightboxModal = document.getElementById("lightbox-modal");
+    const lightboxImg = document.getElementById("lightbox-img");
+
+    function openGalleryAt(index) {
+      currentGalleryIndex = index;
+      renderMedia();
+      lightboxModal.classList.remove("opacity-0", "pointer-events-none");
+      lightboxModal.classList.add("opacity-100", "pointer-events-auto");
+    }
+
+    function renderMedia() {
+      const activeItem = galleryItems[currentGalleryIndex];
+      lightboxImg.src = activeItem.src;
+    }
+
+    function nextMedia() {
+      currentGalleryIndex = (currentGalleryIndex + 1) % galleryItems.length;
+      renderMedia();
+    }
+
+    function prevMedia() {
+      currentGalleryIndex = (currentGalleryIndex - 1 + galleryItems.length) % galleryItems.length;
+      renderMedia();
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.remove("opacity-100", "pointer-events-auto");
+      lightboxModal.classList.add("opacity-0", "pointer-events-none");
+    }
+
+    // Navegación con teclado (Estilo macOS / iOS)
+    document.addEventListener("keydown", function(e) {
+      if (lightboxModal.classList.contains("opacity-100")) {
+        if (e.key === "Escape") closeLightbox();
+        if (e.key === "ArrowRight") nextMedia();
+        if (e.key === "ArrowLeft") prevMedia();
+      }
+    });
+
+    // Cerrar haciendo clic afuera del contenedor de imagen
+    lightboxModal.addEventListener("click", function(e) {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+
+    // CONTROL DE INTERACTIVIDAD Y DESPLAZAMIENTO INERCIAL CON LENIS INTEGRADO
+    document.addEventListener("DOMContentLoaded", function () {
+      
+      // ==========================================
+      // 1. REPRODUCIR SMOOTH SCROLL (LENIS)
+      // ==========================================
+      const script = document.createElement('script');
+      script.src = 'https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js';
+      script.onload = () => {
+        const lenis = new Lenis({
+          duration: 1.2,
+          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+          direction: 'vertical',
+          gestureDirection: 'vertical',
+          smooth: true,
+          mouseMultiplier: 1,
+          smoothTouch: false,
+          touchMultiplier: 2,
+          infinite: false,
+        });
+
+        function raf(time) {
+          lenis.raf(time);
+          requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        if (isDesktop) {
+          lenis.on('scroll', (e) => {
+            const scrolled = e.scroll;
+            document.querySelector('.fine-lines').style.transform = `translate3d(0, ${scrolled * 0.05}px, 0)`;
+          });
+        }
+      };
+      document.head.appendChild(script);
+
+      // ==========================================
+      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL
+      // ==========================================
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+        } else {
+          closeMobileMenu();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+          closeMobileMenu();
+        }
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      }
+
+      // ==========================================
+      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (DESKTOP ONLY)
+      // ==========================================
+      const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      if (isDesktop) {
+        
+        // A. EFECTO MAGNÉTICO
+        const magneticElements = document.querySelectorAll('.js-magnetic');
+        
+        magneticElements.forEach(el => {
+          el.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            this.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+          });
+
+          el.addEventListener('mouseleave', function () {
+            this.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+
+        // B. EFECTO TILT 3D
+        const tiltCards = document.querySelectorAll('.js-tilt');
+        
+        tiltCards.forEach(card => {
+          card.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            
+            const rotateX = ((yc - y) / yc) * 6;
+            const rotateY = ((x - xc) / xc) * 6;
+            
+            this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.02, 1.015)`;
+            this.style.boxShadow = '0 20px 45px rgba(6, 33, 52, 0.08)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            this.style.boxShadow = '';
+          });
+        });
+      }
+
+      // ==========================================
+      // 4. MOTOR DE APARICIÓN ATMOSFÉRICA (APPLE SCROLL REVEAL)
+      // ==========================================
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.03
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      const targets = document.querySelectorAll(".reveal-item");
+      targets.forEach(target => {
+        observer.observe(target);
+      });
+    });
+  </script>
+
+</body>
+</html>

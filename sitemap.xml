@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+        
+  <!-- Página de Inicio (Máxima prioridad de negocio) -->
+  <url>
+    <loc>https://tudominio.com/index.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+  </url>
+
+  <!-- Quiénes Somos (Autoridad de la Institución) -->
+  <url>
+    <loc>https://tudominio.com/quienes-somos.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Misión, Visión y Valores (Propósito de marca) -->
+  <url>
+    <loc>https://tudominio.com/mision-vision-valores.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Bitácora de Actividades (Contenido Dinámico de Alta Frecuencia) -->
+  <url>
+    <loc>https://tudominio.com/actividades.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+
+  <!-- Tips Educativo (Recurso e Interés Social) -->
+  <url>
+    <loc>https://tudominio.com/tips-educativo.html</loc>
+    <lastmod>2026-03-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+
+</urlset>

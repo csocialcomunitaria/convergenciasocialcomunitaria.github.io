@@ -1,0 +1,10 @@
+# Dirección de rastreo permitida para todos los robots buscadores (Google, Bing, Yahoo, DuckDuckGo)
+User-agent: *
+Allow: /
+
+# Optimización: Bloquear rastreo de directorios vacíos o temporales si llegaras a crearlos
+Disallow: /temp/
+Disallow: /assets/private/
+
+# Declaración absoluta del Sitemap del dominio maestro (Reemplaza con tu dominio de producción)
+Sitemap: https://tudominio.com/sitemap.xml

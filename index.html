@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convergencia Social Comunitaria | República Dominicana</title>
+  <!-- Favicon e Identidad de Pestaña Premium -->
+  <link rel="icon" type="image/jpg" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <meta name="description" content="Somos una Institución Social y Comunitaria que promueve personas vinculadas con las comunidades y de trayectoria político social incuestionable, que dignifiquen su comportamiento en la sociedad.">
+  
+  <!-- Tipografía Premium Sans-Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Inter:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0C3C60',    /* Azul Marino */
+              gold: '#FFCB05',    /* Oro */
+              green: '#004a1f',   /* Verde Bosque */
+              dark: '#062134',
+              slate: '#475569',
+              light: '#F8FAFC',
+              white: '#FFFFFF'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- --- ESTILOS DE INTERACCIÓN Y OPTIMIZACIÓN ÉLITE --- -->
+  <style>
+    body {
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+    .text-balance {
+      text-wrap: balance;
+    }
+    
+    /* Estructura de líneas micrométricas de fondo */
+    .fine-lines {
+      background-image: linear-gradient(to right, rgba(12, 60, 96, 0.015) 1px, transparent 1px);
+      background-size: 120px 100%;
+    }
+
+    /* GRADIENTE DE FUSIÓN ATMOSFÉRICA DE APPLE DE ALTA LUMINOSIDAD */
+    .hero-fusion-mask {
+      background: linear-gradient(90deg, 
+        #FFFFFF 0%, 
+        #FFFFFF 38%, 
+        rgba(255, 255, 255, 0.85) 55%, 
+        transparent 100%
+      );
+    }
+    
+    @media (max-width: 1024px) {
+      .hero-fusion-mask {
+        background: linear-gradient(180deg, 
+          rgba(255, 255, 255, 0.98) 0%, 
+          rgba(255, 255, 255, 0.85) 60%, 
+          rgba(255, 255, 255, 0.3) 100%
+        );
+      }
+    }
+
+    /* --- SISTEMA DE REVELACIÓN SCROLL CINEMÁTICO (ESTILO APPLE MAC) --- */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(40px) scale(0.94);
+      filter: blur(8px);
+      transition: 
+        opacity 1.4s cubic-bezier(0.15, 1, 0.3, 1), 
+        transform 1.6s cubic-bezier(0.15, 1, 0.3, 1), 
+        filter 1.2s cubic-bezier(0.15, 1, 0.3, 1);
+      will-change: transform, opacity, filter;
+    }
+    .reveal-item.active {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      filter: blur(0);
+    }
+    
+    .stagger-1 { transition-delay: 80ms; }
+    .stagger-2 { transition-delay: 160ms; }
+    .stagger-3 { transition-delay: 240ms; }
+    .stagger-4 { transition-delay: 320ms; }
+    .stagger-5 { transition-delay: 400ms; }
+
+    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN POR GPU) --- */
+    .js-magnetic {
+      display: inline-block;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      will-change: transform;
+    }
+    .js-tilt {
+      transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .fine-lines {
+      will-change: transform;
+    }
+
+    /* --- ESTILOS DE SOPORTE PARA DESPLAZAMIENTO INERCIAL LENIS --- */
+    html.lenis {
+      height: auto;
+    }
+    .lenis.lenis-smooth {
+      scroll-behavior: auto !important;
+    }
+    .lenis.lenis-smooth [data-lenis-prevent] {
+      overscroll-behavior: contain;
+    }
+    .lenis.lenis-stopped {
+      overflow: hidden;
+    }
+    .lenis.lenis-scrolling iframe {
+      pointer-events: none; /* Evita que los iframes de video interfieran en el scroll */
+    }
+  </style>
+
+  <!-- Script del Core de Lenis Smooth Scroll -->
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+</head>
+<body class="font-sans text-brand-dark antialiased bg-white">
+
+  <!-- Retícula lineal fina de fondo -->
+  <div class="fixed inset-0 fine-lines pointer-events-none z-0"></div>
+
+  <!-- Header Institucional Premium (index.html) - Adaptabilidad Calibrada -->
+  <header class="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 h-16 sm:h-20 lg:h-24 flex items-center justify-between">
+      
+      <!-- Logo Aislado Premium (Conector Magnético) -->
+      <a href="index.html" class="relative z-10 flex items-center js-magnetic">
+        <img class="h-10 sm:h-12 lg:h-16 w-auto object-contain transition-transform duration-300 hover:scale-105" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Logo Convergencia Social Comunitaria">
+      </a>
+      
+      <!-- Menú de Navegación Lineal Premium (Desktop - Conectores Magnéticos) -->
+      <nav class="hidden lg:flex items-center gap-6 xl:gap-8 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="text-brand-navy border-b-2 border-brand-gold pb-1 transition-colors js-magnetic">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green transition-colors js-magnetic">PROPÓSITO</a>
+        <a href="actividades.html" class="hover:text-brand-green transition-colors js-magnetic">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="hover:text-brand-green transition-colors js-magnetic">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green transition-colors js-magnetic">QUIENES SOMOS</a>
+      </nav>
+
+      <!-- Botones de Acción Derecho (CTA Compacto + Hamburguesa) -->
+      <div class="relative z-10 flex items-center gap-2 sm:gap-4">
+        <a href="#contacto" class="inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
+          CONTÁCTANOS
+        </a>
+        
+        <!-- Botón Menú Móvil -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-brand-navy hover:text-brand-green focus:outline-none transition-colors js-magnetic" aria-label="Abrir Menú de Navegación">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cajón de Navegación Móvil -->
+    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-xl lg:hidden z-40 transition-all duration-300">
+      <nav class="flex flex-col p-5 space-y-3.5 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
+        <a href="index.html" class="hover:text-brand-green pl-3 py-0.5">INICIO</a>
+        <a href="mision-vision-valores.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">PROPÓSITO</a>
+        <a href="actividades.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">ACTIVIDADES</a>
+        <a href="tips-educativo.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">TIPS EDUCATIVO</a>
+        <a href="quienes-somos.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">QUIENES SOMOS</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- Immersive Hero (Acoplado al Sistema de Revelación Apple) -->
+    <section class="relative min-h-[65vh] sm:min-h-[80vh] lg:min-h-[90vh] flex items-center bg-cover bg-center lg:bg-[position:right_100%] overflow-hidden border-b border-slate-100" style="background-image: url('https://static.wixstatic.com/media/ab160d_7cac07e6599a4ac9b873b560e297cb61~mv2.jpg'); margin: 0; padding: 0;">
+      
+      <!-- Máscara de Degradado de Fusión Gradual -->
+      <div class="absolute inset-0 hero-fusion-mask z-10"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full relative z-20 py-10 sm:py-16 lg:py-24">
+        <!-- Contenedor con aparición inercial al cargar -->
+        <div class="max-w-xl lg:max-w-2xl space-y-5 sm:space-y-8 reveal-item text-left">
+          
+          <!-- Tipografía unificada compacta -->
+          <h1 class="tracking-tight leading-[1.12] font-sans">
+            <span class="text-brand-green block font-light text-2xl sm:text-3xl lg:text-[40px]">Convergencia</span>
+            <span class="text-brand-navy block font-light text-2xl sm:text-3xl lg:text-[40px] mt-1">Social Comunitaria</span>
+          </h1>
+          
+          <div class="h-0.5 w-12 bg-brand-gold"></div>
+
+          <!-- Párrafo descriptivo ultra-limpio -->
+          <p class="font-body text-[11px] sm:text-xs lg:text-sm text-brand-slate font-light leading-relaxed max-w-md text-balance">
+            Somos una Institución Social y Comunitaria que promueve personas vinculadas con las comunidades y de trayectoria político social incuestionable, que dignifiquen su comportamiento en la sociedad.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Ejes Transversales (Inclinación Física js-tilt) -->
+    <section id="ejes" class="py-16 sm:py-24 lg:py-28 bg-brand-light/50 border-t border-b border-slate-100 relative">
+      <div class="max-w-3xl mx-auto px-6 lg:px-12">
+        <div class="mb-10 sm:mb-16 text-center reveal-item">
+          <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-green tracking-tight uppercase">
+            Sus ejes Transversales son:
+          </h2>
+          <div class="h-px w-16 bg-brand-gold mx-auto mt-3"></div>
+        </div>
+
+        <!-- Lista Vertical de Densidad Calibrada (Aparición Apple) -->
+        <div class="space-y-0 divide-y divide-slate-100 bg-white border border-slate-100 rounded-2xl sm:rounded-3xl overflow-hidden shadow-sm reveal-item stagger-1">
+          
+          <!-- Eje 1 -->
+          <div class="p-4 sm:p-6 lg:p-8 flex gap-4 sm:gap-6 lg:gap-8 items-center hover:bg-slate-50 transition-colors duration-200 js-tilt">
+            <span class="font-mono text-xs sm:text-sm text-brand-gold font-bold whitespace-nowrap flex-shrink-0">1 -</span>
+            <p class="text-xs sm:text-sm lg:text-base font-bold text-brand-navy leading-snug">
+              Educación, Orientación y Capacitación.
+            </p>
+          </div>
+
+          <!-- Eje 2 -->
+          <div class="p-4 sm:p-6 lg:p-8 flex gap-4 sm:gap-6 lg:gap-8 items-center hover:bg-slate-50 transition-colors duration-200 js-tilt">
+            <span class="font-mono text-xs sm:text-sm text-brand-gold font-bold whitespace-nowrap flex-shrink-0">2 -</span>
+            <p class="text-xs sm:text-sm lg:text-base font-bold text-brand-navy leading-snug">
+              Promover valores familiares y de vecindad.
+            </p>
+          </div>
+
+          <!-- Eje 3 -->
+          <div class="p-4 sm:p-6 lg:p-8 flex gap-4 sm:gap-6 lg:gap-8 items-center hover:bg-slate-50 transition-colors duration-200 js-tilt">
+            <span class="font-mono text-xs sm:text-sm text-brand-gold font-bold whitespace-nowrap flex-shrink-0">3 -</span>
+            <p class="text-xs sm:text-sm lg:text-base font-bold text-brand-navy leading-snug text-balance">
+              Promover el liderazgo social y comunitario, ser compromisario con la sociedad para su desarrollo.
+            </p>
+          </div>
+
+          <!-- Eje 4 -->
+          <div class="p-4 sm:p-6 lg:p-8 flex gap-4 sm:gap-6 lg:gap-8 items-center hover:bg-slate-50 transition-colors duration-200 js-tilt">
+            <span class="font-mono text-xs sm:text-sm text-brand-gold font-bold whitespace-nowrap flex-shrink-0">4 -</span>
+            <p class="text-xs sm:text-sm lg:text-base font-bold text-brand-navy leading-snug">
+              Promover cambios en la matriz de hacer política en la República Dominicana.
+            </p>
+          </div>
+
+          <!-- Eje 5 -->
+          <div class="p-4 sm:p-6 lg:p-8 flex gap-4 sm:gap-6 lg:gap-8 items-center hover:bg-slate-50 transition-colors duration-200 js-tilt">
+            <span class="font-mono text-xs sm:text-sm text-brand-gold font-bold whitespace-nowrap flex-shrink-0">5 -</span>
+            <p class="text-xs sm:text-sm lg:text-base font-bold text-brand-navy leading-snug">
+              Articular proyectos sociales, incluyendo el capital social y humano.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Estructura Orgánica -->
+    <section id="estructura" class="py-16 sm:py-24 lg:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12">
+        <div class="mb-12 sm:mb-20 text-center reveal-item">
+          <h2 class="text-xl sm:text-2xl lg:text-3xl font-extrabold text-brand-green tracking-tight uppercase">
+            ESTRUCTURA ORGÁNICA
+          </h2>
+          <div class="h-0.5 w-12 bg-brand-gold mx-auto mt-3"></div>
+        </div>
+
+        <div class="space-y-12 sm:space-y-20">
+          
+          <!-- Coordinador Principal (Inclinación Física js-tilt) -->
+          <div class="flex justify-center reveal-item">
+            <div class="bg-brand-light p-5 sm:p-8 text-center rounded-2xl sm:rounded-[32px] border border-slate-100 max-w-xs sm:max-w-sm w-full shadow-lg shadow-slate-100/50 hover:shadow-xl transition-all duration-300 js-tilt">
+              <div class="relative w-24 h-24 sm:w-32 sm:h-32 mx-auto mb-3">
+                <div class="absolute inset-0 border-2 border-brand-gold rounded-full scale-105"></div>
+                <img class="w-full h-full rounded-full object-cover relative z-10 border-4 border-white shadow-sm" src="https://static.wixstatic.com/media/ab160d_a4226bc112514a63a2362bd1a564e42b~mv2.jpeg" alt="Yovanny Melo Guevara">
+              </div>
+              <h3 class="text-sm sm:text-base font-bold text-brand-navy">Yovanny Melo Guevara</h3>
+              <p class="text-[9px] font-mono text-brand-green uppercase tracking-wider mt-1 font-bold">Coordinador Nacional</p>
+            </div>
+          </div>
+
+          <!-- Nivel Directivo Principal (Aparición Apple Staggered) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+            
+            <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-1 js-tilt">
+              <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_721a379c18b84d408cbb07f74455e554~mv2_d_1352_1314_s_2.jpg" alt="Mireya Peña Marte">
+              <h4 class="font-bold text-brand-navy text-xs sm:text-sm">Mireya Peña Marte</h4>
+              <p class="text-[8px] sm:text-[9px] font-mono text-brand-green uppercase mt-0.5 font-bold">Comisión Finanzas</p>
+            </div>
+
+            <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-2 js-tilt">
+              <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_3b09d5a3ed44449fb660ab3f6d0fc19f~mv2.jpg" alt="Alin Rodriguez">
+              <h4 class="font-bold text-brand-navy text-xs sm:text-sm">Alin Rodriguez</h4>
+              <p class="text-[8px] sm:text-[9px] font-mono text-brand-green uppercase mt-0.5 font-bold">Organización</p>
+            </div>
+
+            <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-3 js-tilt">
+              <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_2b13f863add646dc8bb4dcbbd4426b02~mv2.jpg" alt="Mariano Morales Bulía">
+              <h4 class="font-bold text-brand-navy text-xs sm:text-sm">Mariano Morales Bulía</h4>
+              <p class="text-[8px] sm:text-[9px] font-mono text-brand-green uppercase mt-0.5 font-bold">Comisión Finanzas</p>
+            </div>
+
+            <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-4 js-tilt">
+              <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_51540265902d485cbc6eb9bb104c3402~mv2.jpg" alt="Petra Cabrera">
+              <h4 class="font-bold text-brand-navy text-xs sm:text-sm">Petra Cabrera</h4>
+              <p class="text-[8px] sm:text-[9px] font-mono text-brand-green uppercase mt-0.5 font-bold">Secretaria</p>
+            </div>
+
+          </div>
+
+          <!-- Nivel Departamental -->
+          <div class="space-y-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+              
+              <!-- Coordinadores Fila 1 -->
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-1 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_1d2c3d6776d84914b3465de0b1d9afa4~mv2.jpg" alt="Anny Bidó">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Anny Bidó</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Mujeres Comunitarias</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-2 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_706d4a446231428c99af2f1678284ee1~mv2.jpeg" alt="Jahzieel Pimentel">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Jahzieel Pimentel</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Profesionales y Técnicos</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-3 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_46ee4333e4db4d728c03c24fc218ae0f~mv2.jpeg" alt="Andry Montero">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Andry Montero</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Asesor Fiscalizador</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-4 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_64404501b47142a58bdd7693e71030d1~mv2.jpg" alt="Stalin Melo Gutierrez">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Stalin Melo Gutierrez</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Jóvenes Comunitarios</p>
+              </div>
+
+              <!-- Coordinadores Fila 2 -->
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-1 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_996dcaf26e9843f2ab11111df9adb97f~mv2.jpeg" alt="Oscar Pozo">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Oscar Pozo</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Diseñador Gráfico</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-2 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_e30ea7b5dcf140db857e3dda0ad93a96~mv2.jpeg" alt="Billy Almonte">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Billy Almonte</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Redes Sociales</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-3 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_cb84f71b822b471cb045b23f28d2afc0~mv2.jpg" alt="Escobal Salvador">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Escobal Salvador</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Redes Sociales</p>
+              </div>
+
+              <div class="bg-white border border-slate-100 p-4 sm:p-6 text-center rounded-xl sm:rounded-2xl shadow-sm hover:shadow-md transition-all duration-300 reveal-item stagger-4 js-tilt">
+                <img class="w-16 h-16 sm:w-24 sm:h-24 mx-auto rounded-full object-cover border border-slate-100 mb-3" src="https://static.wixstatic.com/media/ab160d_b1b2baad40624ccca4d4f480759723ff~mv2.jpg" alt="Alexander de la Rosa">
+                <h5 class="font-bold text-brand-navy text-xs sm:text-sm">Alexander de la Rosa</h5>
+                <p class="text-[8px] sm:text-[9px] text-brand-green mt-0.5 font-bold uppercase">Deportes y Cultura</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section: Contacto / Formulario -->
+    <section id="contacto" class="py-16 sm:py-24 lg:py-32 bg-[#004a1f] text-white relative">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 lg:gap-16 items-center">
+          
+          <!-- Información de Contacto -->
+          <div class="lg:col-span-5 space-y-6 sm:space-y-12">
+            <div class="space-y-3">
+              <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white tracking-tight uppercase">
+                CONTÁCTANOS
+              </h2>
+              <div class="h-0.5 w-16 bg-brand-gold"></div>
+              <p class="text-slate-200 text-sm sm:text-base lg:text-lg font-light leading-relaxed">
+                Para cualquier Información poner sus datos aquí
+              </p>
+            </div>
+
+            <div class="h-px w-full bg-white/10"></div>
+
+            <div class="space-y-8 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+              <div class="space-y-2">
+                <p class="font-bold text-brand-gold uppercase font-mono tracking-wider text-[10px]">TELÉFONOS</p>
+                <p class="text-white font-medium leading-relaxed font-mono text-xs sm:text-sm lg:text-base text-balance">
+                  Cel: <span class="whitespace-nowrap">+1 (829) 383-8063</span> <br>
+                  Soporte Directo: <br class="sm:hidden">
+                  <span class="whitespace-nowrap">829-281-8612</span> | 
+                  <span class="whitespace-nowrap">829-665-2362</span> | 
+                  <span class="whitespace-nowrap">829-674-8268</span> | 
+                  <span class="whitespace-nowrap">829-932-7567</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulario Minimalista Compacto -->
+          <div class="lg:col-span-7 bg-white p-5 sm:p-12 shadow-2xl text-brand-dark rounded-2xl sm:rounded-[32px] reveal-item">
+            <form class="space-y-4 sm:space-y-6">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+                <div class="space-y-1.5">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-brand-navy">Nombre *</label>
+                  <input type="text" required class="w-full bg-slate-50 border border-slate-200 focus:border-brand-navy focus:ring-1 focus:ring-brand-navy px-3.5 py-3 text-brand-dark placeholder-slate-400 transition-all outline-none text-xs rounded-lg" placeholder="Nombre *">
+                </div>
+                <div class="space-y-1.5">
+                  <label class="block text-[10px] font-bold uppercase tracking-wider text-brand-navy">Correo *</label>
+                  <input type="email" required class="w-full bg-slate-50 border border-slate-200 focus:border-brand-navy focus:ring-1 focus:ring-brand-navy px-3.5 py-3 text-brand-dark placeholder-slate-400 transition-all outline-none text-xs rounded-lg" placeholder="Correo *">
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label class="block text-[10px] font-bold uppercase tracking-wider text-brand-navy">Nº teléfono</label>
+                <input type="tel" class="w-full bg-slate-50 border border-slate-200 focus:border-brand-navy focus:ring-1 focus:ring-brand-navy px-3.5 py-3 text-brand-dark placeholder-slate-400 transition-all outline-none text-xs rounded-lg" placeholder="Nº teléfono">
+              </div>
+
+              <div class="space-y-1.5">
+                <label class="block text-[10px] font-bold uppercase tracking-wider text-brand-navy">Mensaje</label>
+                <textarea rows="4" class="w-full bg-slate-50 border border-slate-200 focus:border-brand-navy focus:ring-1 focus:ring-brand-navy px-3.5 py-3 text-brand-dark placeholder-slate-400 transition-all outline-none text-xs rounded-lg resize-none" placeholder="Mensaje"></textarea>
+              </div>
+
+              <div class="pt-2">
+                <!-- Botón de Envío Magnético -->
+                <button type="submit" class="w-full py-3 sm:py-4 bg-brand-gold hover:bg-brand-navy hover:text-white text-brand-navy font-bold text-[10px] sm:text-xs tracking-widest uppercase transition-all duration-300 rounded-lg js-magnetic">
+                  Enviar
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-100 bg-white py-12 relative z-10">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img class="h-10 w-auto" src="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png" alt="Convergencia Social Comunitaria Emblema">
+          <p class="text-[10px] sm:text-xs font-mono text-brand-slate">
+            &copy; 2026 CONVERGENCIA SOCIAL COMUNITARIA. Santo Domingo, República Dominicana.
+          </p>
+        </div>
+        
+        <!-- Redes Sociales Exactas -->
+        <div class="flex gap-2">
+          <a href="https://web.facebook.com/pages/category/Community/Convergencia-Social-Comunitaria-203738539643915/?_rdc=1&_rdr" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Facebook">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z"/></svg>
+          </a>
+          <a href="https://twitter.com/yovannymelocc" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Twitter">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 3.778 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/yovanny_melo/" target="_blank" rel="noopener noreferrer" class="p-3 bg-slate-50 text-brand-navy hover:bg-brand-gold hover:text-brand-navy transition-all border border-slate-200" aria-label="Instagram">
+            <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.79.073 7.144.014 8.421 0 8.829 0 12c0 3.27.014 3.679.073 4.957.2 4.353 2.622 6.871 6.98 7.07 1.28.058 1.688.072 4.947.072 3.26 0 3.668-.014 4.948-.072 4.354-.2 6.872-2.718 7.07-7.07.058-1.278.072-1.686.072-4.947 0-3.26-.014-3.668-.072-4.948-.2-4.354-2.717-6.872-7.07-7.07C15.668.014 15.26 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT DE INTERACTIVIDAD RESPONSIVA Y FÍSICA DE MOVIMIENTO AVANZADA -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      
+      // ==========================================
+      // 1. INICIALIZADOR DE DESPLAZAMIENTO INERCIAL LENIS
+      // ==========================================
+      const lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Curva de desaceleración exponencial (Apple feel)
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        mouseMultiplier: 1,
+        smoothTouch: false, // Conservar inercia nativa elástica de iOS/Android
+        touchMultiplier: 2,
+        infinite: false,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      // Sincronizar Lenis con los enlaces locales (#contacto)
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          const target = document.querySelector(targetId);
+          if (target) {
+            lenis.scrollTo(target, {
+              offset: -40,
+              duration: 1.5,
+              easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
+            });
+          }
+        });
+      });
+
+      // ==========================================
+      // 2. CONTROL DE MENÚ MÓVIL
+      // ==========================================
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const menuIcon = document.getElementById('menu-icon');
+
+      menuBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
+        } else {
+          closeMobileMenu();
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!mobileMenu.contains(e.target) && !menuBtn.contains(e.target)) {
+          closeMobileMenu();
+        }
+      });
+
+      mobileMenu.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add('hidden');
+        menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
+      }
+
+      // ==========================================
+      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (DESKTOP ONLY)
+      // ==========================================
+      const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+      if (isDesktop) {
+        
+        // A. EFECTO MAGNÉTICO (Atracción inercial de elementos clave)
+        const magneticElements = document.querySelectorAll('.js-magnetic');
+        
+        magneticElements.forEach(el => {
+          el.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            this.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+          });
+
+          el.addEventListener('mouseleave', function () {
+            this.style.transform = 'translate3d(0, 0, 0)';
+          });
+        });
+
+        // B. EFECTO TILT 3D (Inclinación física sobre eje Z)
+        const tiltCards = document.querySelectorAll('.js-tilt');
+        
+        tiltCards.forEach(card => {
+          card.addEventListener('mousemove', function (e) {
+            const rect = this.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const xc = rect.width / 2;
+            const yc = rect.height / 2;
+            
+            const rotateX = ((yc - y) / yc) * 6;
+            const rotateY = ((x - xc) / xc) * 6;
+            
+            this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.02, 1.015)`;
+            this.style.boxShadow = '0 20px 45px rgba(6, 33, 52, 0.08)';
+          });
+
+          card.addEventListener('mouseleave', function () {
+            this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+            this.style.boxShadow = '';
+          });
+        });
+
+        // C. PARALLAX ASOCIADO AL LOOP DE RENDERING DE LENIS
+        lenis.on('scroll', (e) => {
+          const scrolled = e.scroll;
+          // Desplazamiento ultra-preciso de la retícula de fondo libre de lag
+          document.querySelector('.fine-lines').style.transform = `translate3d(0, ${scrolled * 0.05}px, 0)`;
+        });
+      }
+
+      // ==========================================
+      // 4. MOTOR DE APARICIÓN ATMOSFÉRICA (APPLE SCROLL REVEAL)
+      // ==========================================
+      const observerOptions = {
+        root: null,
+        rootMargin: "0px",
+        threshold: 0.03
+      };
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+
+      // Registrar elementos
+      const targets = document.querySelectorAll(".reveal-item");
+      targets.forEach(target => {
+        observer.observe(target);
+      });
+    });
+  </script>
+
+</body>
+</html>
