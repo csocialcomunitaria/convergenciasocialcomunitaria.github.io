@@ -6,7 +6,7 @@
         
   <!-- Página de Inicio (Máxima prioridad de negocio) -->
   <url>
-    <loc>https://tudominio.com/index.html</loc>
+    <loc>https://convergenciasocialcomunitaria.github.io/index.html</loc>
     <lastmod>2026-03-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
@@ -14,7 +14,7 @@
 
   <!-- Quiénes Somos (Autoridad de la Institución) -->
   <url>
-    <loc>https://tudominio.com/quienes-somos.html</loc>
+    <loc>https://convergenciasocialcomunitaria.github.io/quienes-somos.html</loc>
     <lastmod>2026-03-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -22,7 +22,7 @@
 
   <!-- Misión, Visión y Valores (Propósito de marca) -->
   <url>
-    <loc>https://tudominio.com/mision-vision-valores.html</loc>
+    <loc>https://convergenciasocialcomunitaria.github.io/mision-vision-valores.html</loc>
     <lastmod>2026-03-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
@@ -30,7 +30,7 @@
 
   <!-- Bitácora de Actividades (Contenido Dinámico de Alta Frecuencia) -->
   <url>
-    <loc>https://tudominio.com/actividades.html</loc>
+    <loc>https://convergenciasocialcomunitaria.github.io/actividades.html</loc>
     <lastmod>2026-03-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.70</priority>
@@ -38,7 +38,7 @@
 
   <!-- Tips Educativo (Recurso e Interés Social) -->
   <url>
-    <loc>https://tudominio.com/tips-educativo.html</loc>
+    <loc>https://convergenciasocialcomunitaria.github.io/tips-educativo.html</loc>
     <lastmod>2026-03-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>

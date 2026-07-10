@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <!-- Favicon e Identidad de Pestaña Premium -->
-  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
-  <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
   <title>¿Quiénes Somos? | Convergencia Social Comunitaria</title>
   <meta name="description" content="Conoce la identidad y el sistema de reconocimiento de la Convergencia Social Comunitaria.">
   
+  <!-- Favicon e Identidad de Pestaña Premium -->
+  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+  <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
+
   <!-- Tipografía Premium Sans-Serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,10 +27,10 @@
           },
           colors: {
             brand: {
-              navy: '#0C3C60',    /* Azul Marino */
-              gold: '#FFCB05',    /* Oro */
-              green: '#004a1f',   /* Verde Bosque del Logo */
-              dark: '#062134',
+              navy: '#004a1f',    /* Reemplazado por Verde Bosque Principal */
+              gold: '#FFCB05',    /* Oro / Amarillo de la marca */
+              green: '#004a1f',   /* Verde Bosque */
+              dark: '#001c0c',    /* Verde Bosque Ultra Oscuro para alto contraste */
               slate: '#475569',
               light: '#F8FAFC',
               white: '#FFFFFF'
@@ -50,10 +51,23 @@
       text-wrap: balance;
     }
     
-    /* Estructura de líneas micrométricas de fondo */
+    /* Estructura de líneas micrométricas de fondo (Calibrado a Verde Bosque) */
     .fine-lines {
-      background-image: linear-gradient(to right, rgba(12, 60, 96, 0.015) 1px, transparent 1px);
+      background-image: linear-gradient(to right, rgba(0, 74, 31, 0.015) 1px, transparent 1px);
       background-size: 120px 100%;
+    }
+
+    /* Animación suave para Dropdowns */
+    .dropdown-menu {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+      transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .dropdown-trigger:hover .dropdown-menu {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
     }
 
     /* --- SISTEMA DE REVELACIÓN SCROLL CINEMÁTICO (ESTILO APPLE MAC) --- */
@@ -75,7 +89,13 @@
     
     .stagger-1 { transition-delay: 80ms; }
 
-    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN POR GPU) --- */
+    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN EXTREMA POR GPU) --- */
+    .js-magnetic, .js-tilt, .reveal-item, .fine-lines {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transform-style: preserve-3d;
+      perspective: 1000px;
+    }
     .js-magnetic {
       display: inline-block;
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -83,7 +103,6 @@
     }
     .js-tilt {
       transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-      transform-style: preserve-3d;
       will-change: transform;
     }
     .fine-lines {
@@ -108,7 +127,7 @@
     }
   </style>
 
-  <!-- Script del Core de Lenis Smooth Scroll -->
+  <!-- Script del Core de Lenis Smooth Scroll (Carga Síncrona Segura) -->
   <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
 </head>
 <body class="font-sans text-brand-dark antialiased bg-white">
@@ -134,9 +153,10 @@
         <a href="quienes-somos.html" class="text-brand-navy border-b-2 border-brand-gold pb-1 transition-colors js-magnetic">QUIENES SOMOS</a>
       </nav>
 
-      <!-- Botones de Acción Derecho (CTA + Hamburguesa) -->
+      <!-- Botones de Acción Derecho (CTA Compacto + Hamburguesa) -->
       <div class="relative z-10 flex items-center gap-2 sm:gap-4">
-        <a href="index.html#contacto" class="inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
+        <!-- Ocultado en móviles ('hidden lg:inline-flex') para eliminar el ruido visual -->
+        <a href="index.html#contacto" class="hidden lg:inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
           CONTÁCTANOS
         </a>
         
@@ -149,8 +169,8 @@
       </div>
     </div>
 
-    <!-- Cajón de Navegación Móvil -->
-    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-xl lg:hidden z-40 transition-all duration-300">
+    <!-- Cajón de Navegación Móvil (Blanco Sólido de Cobertura Total - Letras en su Posición Original) -->
+    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full h-[calc(100vh-64px)] sm:h-[calc(100vh-80px)] bg-white lg:hidden z-40 transition-all duration-300 shadow-xl overflow-y-auto">
       <nav class="flex flex-col p-5 space-y-3.5 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
         <a href="index.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">INICIO</a>
         <a href="mision-vision-valores.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">PROPÓSITO</a>
@@ -197,7 +217,7 @@
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-slate-100 bg-white py-12 sm:py-16 relative z-10">
+  <footer class="border-t border-slate-100 bg-white py-12 relative z-10">
     <div class="max-w-7xl mx-auto px-6 lg:px-12">
       <div class="flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8">
         <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
@@ -223,12 +243,12 @@
     </div>
   </footer>
 
-  <!-- SCRIPT MOTOR DE ANIMACIÓN, INTERACTIVIDAD MÓVIL Y AOS CON LENIS INTEGRADO -->
+  <!-- SCRIPT DE INTERACTIVIDAD RESPONSIVA, FÍSICA DE MOVIMIENTO AVANZADA Y OPTIMIZACIÓN A 60FPS (V-SYNC) -->
   <script>
     document.addEventListener("DOMContentLoaded", function () {
       
       // ==========================================
-      // 1. REPRODUCIR SMOOTH SCROLL (LENIS)
+      // 1. INICIALIZADOR DE DESPLAZAMIENTO INERCIAL LENIS
       // ==========================================
       const script = document.createElement('script');
       script.src = 'https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js';
@@ -261,7 +281,7 @@
       document.head.appendChild(script);
 
       // ==========================================
-      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL
+      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL (BLANCO SÓLIDO Y COBERTURA TOTAL DE PANTALLA)
       // ==========================================
       const menuBtn = document.getElementById('mobile-menu-btn');
       const mobileMenu = document.getElementById('mobile-menu');
@@ -271,6 +291,8 @@
         e.stopPropagation();
         const isHidden = mobileMenu.classList.contains('hidden');
         if (isHidden) {
+          // Bloquear scroll de la página de fondo
+          document.body.style.overflow = 'hidden';
           mobileMenu.classList.remove('hidden');
           menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
         } else {
@@ -289,30 +311,41 @@
       });
 
       function closeMobileMenu() {
+        document.body.style.overflow = ''; // Habilitar scroll nuevamente
         mobileMenu.classList.add('hidden');
         menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
       }
 
       // ==========================================
-      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (DESKTOP ONLY)
+      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (60 FPS - DESKTOP ONLY)
       // ==========================================
       const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
       if (isDesktop) {
         
-        // A. EFECTO MAGNÉTICO
+        // A. EFECTO MAGNÉTICO CON CONTROL V-SYNC (requestAnimationFrame)
         const magneticElements = document.querySelectorAll('.js-magnetic');
         
         magneticElements.forEach(el => {
+          let ticking = false;
+
           el.addEventListener('mousemove', function (e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left - rect.width / 2;
-            const y = e.clientY - rect.top - rect.height / 2;
-            this.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                const rect = el.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                el.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+                ticking = false;
+              });
+              ticking = true;
+            }
           });
 
           el.addEventListener('mouseleave', function () {
-            this.style.transform = 'translate3d(0, 0, 0)';
+            window.requestAnimationFrame(() => {
+              el.style.transform = 'translate3d(0, 0, 0)';
+            });
           });
         });
       }

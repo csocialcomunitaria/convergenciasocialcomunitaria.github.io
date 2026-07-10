@@ -7,4 +7,4 @@ Disallow: /temp/
 Disallow: /assets/private/
 
 # Declaración absoluta del Sitemap del dominio maestro (Reemplaza con tu dominio de producción)
-Sitemap: https://tudominio.com/sitemap.xml
+Sitemap: https://convergenciasocialcomunitaria.github.io/sitemap.xml

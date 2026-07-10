@@ -4,11 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Actividades Recientes | Convergencia Social Comunitaria</title>
+  <meta name="description" content="Explora las actividades, encuentros comunitarios y presencia social de la Convergencia Social Comunitaria.">
+  
   <!-- Favicon e Identidad de Pestaña Premium -->
   <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
   <link rel="apple-touch-icon" href="https://static.wixstatic.com/media/ab160d_c0295e1122c3419e8dd0a223f376801b~mv2_d_11425_10854_s_4_2.png">
-  <meta name="description" content="Explora las actividades, encuentros comunitarios y presencia social de la Convergencia Social Comunitaria.">
-  
+
   <!-- Tipografía Premium Sans-Serif -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,10 +27,10 @@
           },
           colors: {
             brand: {
-              navy: '#0C3C60',    /* Azul Marino */
-              gold: '#FFCB05',    /* Oro */
-              green: '#004a1f',   /* Verde Bosque del Logo */
-              dark: '#062134',
+              navy: '#004a1f',    /* Reemplazado por Verde Bosque Principal */
+              gold: '#FFCB05',    /* Oro / Amarillo de la marca */
+              green: '#004a1f',   /* Verde Bosque */
+              dark: '#001c0c',    /* Verde Bosque Ultra Oscuro para alto contraste */
               slate: '#475569',
               light: '#F8FAFC',
               white: '#FFFFFF'
@@ -50,9 +51,9 @@
       text-wrap: balance;
     }
     
-    /* Estructura de líneas micrométricas de fondo */
+    /* Estructura de líneas micrométricas de fondo (Calibrado a Verde Bosque) */
     .fine-lines {
-      background-image: linear-gradient(to right, rgba(12, 60, 96, 0.015) 1px, transparent 1px);
+      background-image: linear-gradient(to right, rgba(0, 74, 31, 0.015) 1px, transparent 1px);
       background-size: 120px 100%;
     }
 
@@ -105,8 +106,6 @@
       transform: translateY(0) scale(1);
       filter: blur(0);
     }
-    
-    .stagger-1 { transition-delay: 80ms; }
 
     /* Botón de control de estilo vidrio líquido de Apple para navegación y reproducción */
     .glass-nav-btn {
@@ -123,7 +122,13 @@
       transform: scale(1.08);
     }
 
-    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN POR GPU) --- */
+    /* --- TOKENS DE FÍSICA DE INTERACCIÓN (ACELERACIÓN EXTREMA POR GPU) --- */
+    .js-magnetic, .js-tilt, .reveal-item, .fine-lines {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      transform-style: preserve-3d;
+      perspective: 1000px;
+    }
     .js-magnetic {
       display: inline-block;
       transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
@@ -131,7 +136,6 @@
     }
     .js-tilt {
       transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-      transform-style: preserve-3d;
       will-change: transform;
     }
     .fine-lines {
@@ -156,7 +160,7 @@
     }
   </style>
 
-  <!-- Script del Core de Lenis Smooth Scroll -->
+  <!-- Script del Core de Lenis Smooth Scroll (Carga Síncrona Segura) -->
   <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
 </head>
 <body class="font-sans text-brand-dark antialiased bg-white">
@@ -182,9 +186,10 @@
         <a href="quienes-somos.html" class="hover:text-brand-green transition-colors js-magnetic">QUIENES SOMOS</a>
       </nav>
 
-      <!-- Botones de Acción Derecho (CTA + Hamburguesa) -->
+      <!-- Botones de Acción Derecho (CTA Compacto + Hamburguesa) -->
       <div class="relative z-10 flex items-center gap-2 sm:gap-4">
-        <a href="index.html#contacto" class="inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
+        <!-- Ocultado en móviles ('hidden lg:inline-flex') para eliminar el ruido visual -->
+        <a href="index.html#contacto" class="hidden lg:inline-flex items-center justify-center px-3 py-2 sm:px-5 sm:py-3 text-[9px] sm:text-[11px] font-bold tracking-[0.12em] sm:tracking-[0.15em] text-white bg-[#004a1f] hover:bg-brand-navy transition-all duration-300 rounded-lg js-magnetic">
           CONTÁCTANOS
         </a>
         
@@ -197,8 +202,8 @@
       </div>
     </div>
 
-    <!-- Cajón de Navegación Móvil -->
-    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full bg-white border-b border-slate-200 shadow-xl lg:hidden z-40 transition-all duration-300">
+    <!-- Cajón de Navegación Móvil (Blanco Sólido de Cobertura Total - Letras en su Posición Original) -->
+    <div id="mobile-menu" class="hidden absolute top-16 sm:top-20 left-0 w-full h-[calc(100vh-64px)] sm:h-[calc(100vh-80px)] bg-white lg:hidden z-40 transition-all duration-300 shadow-xl overflow-y-auto">
       <nav class="flex flex-col p-5 space-y-3.5 text-[11px] font-bold tracking-[0.15em] text-brand-navy/80">
         <a href="index.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">INICIO</a>
         <a href="mision-vision-valores.html" class="hover:text-brand-green pl-3 py-0.5 transition-colors">PROPÓSITO</a>
@@ -222,7 +227,7 @@
           </h2>
         </div>
 
-        <!-- Línea Física de Tiempo -->
+        <!-- Línea Física de Tiempo (Oculta en móviles muy pequeños para optimizar espacio, visible sm+) -->
         <div class="absolute left-6 lg:left-1/2 top-32 sm:top-48 bottom-0 w-px bg-slate-100 z-0 hidden sm:block"></div>
 
         <!-- Densidad vertical unificada (gap space-y-12 en móviles, space-y-28 en desktop) -->
@@ -243,7 +248,7 @@
               <div class="relative aspect-video rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-slate-950 group cursor-pointer js-tilt">
                 <!-- Reproductor de Video en Directo -->
                 <iframe id="video-act-1" class="w-full h-full object-cover" src="https://www.youtube.com/embed/ol5LA20rnW4?enablejsapi=1" title="Entrevista Yovanny Melo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                <!-- Botón de expansión a pantalla completa -->
+                <!-- Botón de expansión a pantalla completa premium (YouTube) -->
                 <button onclick="window.open('https://www.youtube.com/watch?v=ol5LA20rnW4', '_blank')" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-20 p-2 sm:p-2.5 rounded-lg bg-black/60 text-white hover:bg-brand-gold hover:text-brand-navy transition-colors shadow-md" aria-label="Expandir Video">
                   <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 8V4m0 0h4M4 4l5 5m11-5h-4m4 0v4m0-4l-5 5M4 20v-4m0 4h4m-4 0l5-5m11 5h-4m4 0v-4m0 4l-5-5"/></svg>
                 </button>
@@ -251,7 +256,7 @@
             </div>
           </div>
 
-          <!-- Actividad 2: Galería de Diapositivas -->
+          <!-- Actividad 2: Galería de Diapositivas (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 2</span>
@@ -265,11 +270,11 @@
             <div class="lg:col-span-6 lg:order-1 lg:pr-12">
               <div class="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 bg-brand-light aspect-[4/3] group js-tilt">
                 <div id="carousel-container" class="w-full h-full relative">
-                  <!-- Slide 1 (Index 0 en la galería global) -->
+                  <!-- Slide 1 (Index 0 en la galería global de imágenes) -->
                   <img onclick="openGalleryAt(0)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-100 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_71e5a5a52ca74208867b5f48821e5c5e~mv2.jpg" alt="Encuentro 1">
-                  <!-- Slide 2 (Index 1 en la galería global) -->
+                  <!-- Slide 2 (Index 1 en la galería global de imágenes) -->
                   <img onclick="openGalleryAt(1)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_22976911593b486fbae99109d2cf4914~mv2.jpg" alt="Encuentro 2">
-                  <!-- Slide 3 (Index 2 en la galería global) -->
+                  <!-- Slide 3 (Index 2 en la galería global de imágenes) -->
                   <img onclick="openGalleryAt(2)" class="carousel-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 opacity-0 cursor-zoom-in" src="https://static.wixstatic.com/media/ab160d_32753a93ca0544cf9e2f20a5193d8b23~mv2.jpg" alt="Encuentro 3">
                 </div>
                 <!-- Controles del Carrusel de la Sección -->
@@ -282,7 +287,7 @@
             </div>
           </div>
 
-          <!-- Actividad 3: Andrés Navarro -->
+          <!-- Actividad 3: Andrés Navarro (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 3</span>
@@ -294,14 +299,14 @@
             <div class="absolute left-6 lg:left-1/2 w-4 h-4 rounded-full bg-brand-gold border-4 border-white -translate-x-2 hidden sm:block"></div>
 
             <div class="lg:col-span-6 lg:pl-12">
-              <!-- Click abre el Lightbox index 3 (js-tilt asignado) -->
+              <!-- Click abre el Lightbox index 3 -->
               <div onclick="openGalleryAt(3)" class="rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg border border-slate-100 aspect-square max-w-[280px] sm:max-w-sm mx-auto bg-slate-50 cursor-zoom-in js-tilt">
                 <img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" src="https://static.wixstatic.com/media/ab160d_667d61e2944f4797b89e71cb225e2eac~mv2.jpg" alt="Reunión con Andrés Navarro">
               </div>
             </div>
           </div>
 
-          <!-- Actividad 4: Haras Nacionales -->
+          <!-- Actividad 4: Haras Nacionales (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 4</span>
@@ -323,7 +328,7 @@
             </div>
           </div>
 
-          <!-- Actividad 5: Vocero Abel Martínez -->
+          <!-- Actividad 5: Vocero Abel Martínez (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 5</span>
@@ -345,7 +350,7 @@
             </div>
           </div>
 
-          <!-- Actividad 6: Apoyo UASD (Fotografía Pura) -->
+          <!-- Actividad 6: Apoyo UASD (Fotografía Pura) (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 6</span>
@@ -364,7 +369,7 @@
             </div>
           </div>
 
-          <!-- Actividad 7: Equipo UASD Dr. Asjana -->
+          <!-- Actividad 7: Equipo UASD Dr. Asjana (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 7</span>
@@ -383,7 +388,7 @@
             </div>
           </div>
 
-          <!-- Actividad 8: Diálogo con Dirigentes -->
+          <!-- Actividad 8: Diálogo con Dirigentes (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 8</span>
@@ -402,7 +407,7 @@
             </div>
           </div>
 
-          <!-- Actividad 9: Asamblea Comunitaria Santiago -->
+          <!-- Actividad 9: Asamblea Comunitaria Santiago (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 9</span>
@@ -421,7 +426,7 @@
             </div>
           </div>
 
-          <!-- Actividad 10: Asamblea Nacional 2013 -->
+          <!-- Actividad 10: Asamblea Nacional 2013 (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 10</span>
@@ -440,7 +445,7 @@
             </div>
           </div>
 
-          <!-- Actividad 11: Planificación Estratégica -->
+          <!-- Actividad 11: Planificación Estratégica (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 11</span>
@@ -459,7 +464,7 @@
             </div>
           </div>
 
-          <!-- Actividad 12: Rueda de Prensa Logros -->
+          <!-- Actividad 12: Rueda de Prensa Logros (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 12</span>
@@ -478,7 +483,7 @@
             </div>
           </div>
 
-          <!-- Actividad 13: Apoyo Carlos Julio Feliz -->
+          <!-- Actividad 13: Apoyo Carlos Julio Feliz (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 13</span>
@@ -497,7 +502,7 @@
             </div>
           </div>
 
-          <!-- Actividad 14: Reunión de Coordinación -->
+          <!-- Actividad 14: Reunión de Coordinación (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 14</span>
@@ -516,7 +521,7 @@
             </div>
           </div>
 
-          <!-- Actividad 15: Encuentros Regionales -->
+          <!-- Actividad 15: Encuentros Regionales (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 15</span>
@@ -535,12 +540,12 @@
             </div>
           </div>
 
-          <!-- Actividad 16: Donación Casa de Convergencia -->
+          <!-- Actividad 16: Donación Casa de Convergencia (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 16</span>
               <h3 class="text-sm sm:text-base lg:text-lg xl:text-xl font-bold text-brand-navy mt-1.5 sm:mt-3 leading-snug uppercase">
-                Exposición de Carlos Julio Feliz and donación de Franklin Ferreira de la casa de convergencia.
+                Exposición de Carlos Julio Feliz y donación de Franklin Ferreira de la casa de convergencia.
               </h3>
             </div>
 
@@ -554,7 +559,7 @@
             </div>
           </div>
 
-          <!-- Actividad 17: Evaluación Nacional 2011 -->
+          <!-- Actividad 17: Evaluación Nacional 2011 (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 17</span>
@@ -573,7 +578,7 @@
             </div>
           </div>
 
-          <!-- Actividad 18: Creación de Jóvenes Comunitarios -->
+          <!-- Actividad 18: Creación de Jóvenes Comunitarios (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 18</span>
@@ -592,7 +597,7 @@
             </div>
           </div>
 
-          <!-- Actividad 19: Diversas Actividades Carlos Julio -->
+          <!-- Actividad 19: Diversas Actividades Carlos Julio (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 19</span>
@@ -611,7 +616,7 @@
             </div>
           </div>
 
-          <!-- Actividad 20: Apoyo Visitas Sorpresa -->
+          <!-- Actividad 20: Apoyo Visitas Sorpresa (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 20</span>
@@ -630,7 +635,7 @@
             </div>
           </div>
 
-          <!-- Actividad 21: Candidatura Danilo Medina (Foto 1) -->
+          <!-- Actividad 21: Candidatura Danilo Medina (Foto 1) (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 21</span>
@@ -649,7 +654,7 @@
             </div>
           </div>
 
-          <!-- Actividad 22: Candidatura Danilo Medina (Foto 2) -->
+          <!-- Actividad 22: Candidatura Danilo Medina (Foto 2) (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 22</span>
@@ -668,7 +673,7 @@
             </div>
           </div>
 
-          <!-- Actividad 23: Recepción Roberto Salcedo -->
+          <!-- Actividad 23: Recepción Roberto Salcedo (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 23</span>
@@ -687,7 +692,7 @@
             </div>
           </div>
 
-          <!-- Actividad 24: Reunión Antonio Isa Conde -->
+          <!-- Actividad 24: Reunión Antonio Isa Conde (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 24</span>
@@ -706,7 +711,7 @@
             </div>
           </div>
 
-          <!-- Actividad 25: Tribunal de la Tarde -->
+          <!-- Actividad 25: Tribunal de la Tarde (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 25</span>
@@ -725,7 +730,7 @@
             </div>
           </div>
 
-          <!-- Actividad 26: Organización Sánchez Ramírez -->
+          <!-- Actividad 26: Organización Sánchez Ramírez (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 26</span>
@@ -744,7 +749,7 @@
             </div>
           </div>
 
-          <!-- Actividad 27: Peralvillo Monte Plata -->
+          <!-- Actividad 27: Peralvillo Monte Plata (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 27</span>
@@ -763,7 +768,7 @@
             </div>
           </div>
 
-          <!-- Actividad 28: Agricultores Santa Ana, Cotui -->
+          <!-- Actividad 28: Agricultores Santa Ana, Cotui (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 28</span>
@@ -782,7 +787,7 @@
             </div>
           </div>
 
-          <!-- Actividad 29: Trabajo de Campo Agrario -->
+          <!-- Actividad 29: Trabajo de Campo Agrario (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 29</span>
@@ -801,7 +806,7 @@
             </div>
           </div>
 
-          <!-- Actividad 30: 49 Coordinadores DN -->
+          <!-- Actividad 30: 49 Coordinadores DN (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 30</span>
@@ -820,7 +825,7 @@
             </div>
           </div>
 
-          <!-- Actividad 31: Programa Una Razón Social -->
+          <!-- Actividad 31: Programa Una Razón Social (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 31</span>
@@ -839,7 +844,7 @@
             </div>
           </div>
 
-          <!-- Actividad 32: Alcalde Juan Esteban -->
+          <!-- Actividad 32: Alcalde Juan Esteban (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 32</span>
@@ -858,7 +863,7 @@
             </div>
           </div>
 
-          <!-- Actividad 33: Coordinación de Enlace -->
+          <!-- Actividad 33: Coordinación de Enlace (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 33</span>
@@ -877,7 +882,7 @@
             </div>
           </div>
 
-          <!-- Actividad 34: Coordinador de Azua -->
+          <!-- Actividad 34: Coordinador de Azua (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 34</span>
@@ -896,7 +901,7 @@
             </div>
           </div>
 
-          <!-- Actividad 35: Cooperativa de Larimar -->
+          <!-- Actividad 35: Cooperativa de Larimar (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:text-right lg:pr-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 35</span>
@@ -915,7 +920,7 @@
             </div>
           </div>
 
-          <!-- Actividad 36: Conuquito Los Mellitos -->
+          <!-- Actividad 36: Conuquito Los Mellitos (Inclinación física js-tilt) -->
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 sm:gap-8 items-center reveal-item">
             <div class="lg:col-span-6 lg:order-2 lg:pl-12">
               <span class="font-mono text-[10px] sm:text-xs text-brand-gold font-bold">ACTIVIDAD 36</span>
@@ -992,158 +997,50 @@
     </div>
   </footer>
 
-  <!-- SCRIPT CARRUSEL DE IMÁGENES NATIVO, MOTOR DE ANIMACIÓN, INTERACTIVIDAD MÓVIL Y AOS CON LENIS INTEGRADO -->
+  <!-- SCRIPT DE INTERACTIVIDAD RESPONSIVA, FÍSICA DE MOVIMIENTO AVANZADA Y OPTIMIZACIÓN A 60FPS (V-SYNC) -->
   <script>
-    // Configuración del carrusel de la Actividad 2
-    let currentSlide = 0;
-    const slides = document.querySelectorAll(".carousel-slide");
-    const bullets = document.querySelectorAll(".carousel-bullet");
-
-    function setSlide(index) {
-      slides.forEach((slide, i) => {
-        if (i === index) {
-          slide.classList.remove("opacity-0");
-          slide.classList.add("opacity-100");
-          bullets[i].classList.remove("bg-white/40");
-          bullets[i].classList.add("bg-white/80");
-        } else {
-          slide.classList.remove("opacity-100");
-          slide.classList.add("opacity-0");
-          bullets[i].classList.remove("bg-white/80");
-          bullets[i].classList.add("bg-white/40");
-        }
-      });
-      currentSlide = index;
-    }
-
-    // Rotación automática del carrusel cada 4 segundos
-    setInterval(() => {
-      let next = (currentSlide + 1) % slides.length;
-      setSlide(next);
-    }, 4000);
-
-    // SISTEMA UNIFICADO DE GALERÍA LIGHTBOX
-    const galleryItems = [
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_71e5a5a52ca74208867b5f48821e5c5e~mv2.jpg' },                      // Actividad 2 - Slide 1 (Index 0)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_22976911593b486fbae99109d2cf4914~mv2.jpg' },                      // Actividad 2 - Slide 2 (Index 1)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_32753a93ca0544cf9e2f20a5193d8b23~mv2.jpg' },                      // Actividad 2 - Slide 3 (Index 2)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_667d61e2944f4797b89e71cb225e2eac~mv2.jpg' },                      // Actividad 3 (Index 3)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_acf1aa7d4e584b66a2daca1408572dd9~mv2.jpeg' },                    // Actividad 6 (Index 4)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_a6c04fc9241444cda71b4c5a224fc5a7~mv2.jpg' },                      // Actividad 7 (Index 5)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_53a9b548f4a049c3ab1132e6bcc5c130~mv2.jpg' },                      // Actividad 8 (Index 6)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_af7e116b11e14e8bab935ec885e3896f~mv2.jpg' },                      // Actividad 9 (Index 7)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_c54e7ea45d894de7930691663beecde9~mv2.jpg' },                      // Actividad 10 (Index 8)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_72a79f2e79b04f62a1c4a74edbde4816~mv2.jpg' },                      // Actividad 11 (Index 9)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_62307ccc9d1140f591c54e3a42c6302c~mv2.jpg' },                      // Actividad 12 (Index 10)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_6bbe88d715ea4d41a6b251b7fb301b88~mv2.jpg' },                      // Actividad 13 (Index 11)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_7dfc73aaf73f41d5919b6c5a4d155609~mv2.jpg' },                      // Actividad 14 (Index 12)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_3ed8e55f9dee4904b460e5cfaaba7b6a~mv2.jpg' },                      // Actividad 15 (Index 13)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_45d89f4dbb9e4f5cb55b8ba120651f31~mv2.jpg' },                      // Actividad 16 (Index 14)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_a36b0ccde4924d1d8becedf7769022d6~mv2.jpg' },                      // Actividad 17 (Index 15)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_46560e2f7a26462aa47ab20b763ab9fa~mv2.jpg' },                      // Actividad 18 (Index 16)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_f5fab54dabca45d1b75808ea539b76ff~mv2.jpg' },                      // Actividad 19 (Index 17)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_e55d021d0ce34417ac8ce73eb4c938e7~mv2.jpg' },                      // Actividad 20 (Index 18)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_ee2b441df6be4cbe9baceb165a8b4b89~mv2_d_1600_1200_s_2.jpg' },         // Actividad 21 (Index 19)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_540b9365e0e846358bae1b4ec55370aa~mv2_d_1600_1200_s_2.jpg' },         // Actividad 22 (Index 20)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_88737fd2efe74691b7b15a75239c2638~mv2.jpg' },                      // Actividad 23 (Index 21)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_edfeacfc956f459da8e1ba0df7bc01d4~mv2.jpg' },                      // Actividad 24 (Index 22)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_4604414669194dc58987e9511b5c2292~mv2.jpg' },                      // Actividad 25 (Index 23)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_f5f3ed180b4564b14b0f510105b8c1206~mv2.jpg' },                      // Actividad 26 (Index 24)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_29a6a5e5911e4b6fafe8a2e0bbd39c92~mv2.jpg' },                      // Actividad 27 (Index 25)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_2bc122e5413e447fb2a11c8a01226318~mv2.jpeg' },                     // Actividad 28 (Index 26)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_151f39b997ab467a88015d3f2271a687~mv2.jpeg' },                     // Actividad 29 (Index 27)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_8fb2b77fefd5473585b877f3aea853ae~mv2.jpeg' },                     // Actividad 30 (Index 28)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_69d26a7827fc40c296db11c86914da3e~mv2.jpeg' },                     // Actividad 31 (Index 29)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_ee318c3197864856b0ae12c0699f52f8~mv2.jpeg' },                     // Actividad 32 (Index 30)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_c5753bebddc347f9aae484aea141f8e0~mv2.jpeg' },                     // Actividad 33 (Index 31)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_444123667c0a4dbabdf6af81ff79c470~mv2.jpeg' },                     // Actividad 34 (Index 32)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_18f8ba2ad5c645b0a1a37c4f955fd435~mv2.jpeg' },                     // Actividad 35 (Index 33)
-      { type: 'image', src: 'https://static.wixstatic.com/media/ab160d_7d1b761cca0241a6871fc3aeb13738d5~mv2_d_1280_1280_s_2.jpeg' },        // Actividad 36 (Index 34)
-    ];
-
-    let currentGalleryIndex = 0;
-    const lightboxModal = document.getElementById("lightbox-modal");
-    const lightboxImg = document.getElementById("lightbox-img");
-
-    function openGalleryAt(index) {
-      currentGalleryIndex = index;
-      renderMedia();
-      lightboxModal.classList.remove("opacity-0", "pointer-events-none");
-      lightboxModal.classList.add("opacity-100", "pointer-events-auto");
-    }
-
-    function renderMedia() {
-      const activeItem = galleryItems[currentGalleryIndex];
-      lightboxImg.src = activeItem.src;
-    }
-
-    function nextMedia() {
-      currentGalleryIndex = (currentGalleryIndex + 1) % galleryItems.length;
-      renderMedia();
-    }
-
-    function prevMedia() {
-      currentGalleryIndex = (currentGalleryIndex - 1 + galleryItems.length) % galleryItems.length;
-      renderMedia();
-    }
-
-    function closeLightbox() {
-      lightboxModal.classList.remove("opacity-100", "pointer-events-auto");
-      lightboxModal.classList.add("opacity-0", "pointer-events-none");
-    }
-
-    // Navegación con teclado (Estilo macOS / iOS)
-    document.addEventListener("keydown", function(e) {
-      if (lightboxModal.classList.contains("opacity-100")) {
-        if (e.key === "Escape") closeLightbox();
-        if (e.key === "ArrowRight") nextMedia();
-        if (e.key === "ArrowLeft") prevMedia();
-      }
-    });
-
-    // Cerrar haciendo clic afuera del contenedor de imagen
-    lightboxModal.addEventListener("click", function(e) {
-      if (e.target === lightboxModal) closeLightbox();
-    });
-
-    // CONTROL DE INTERACTIVIDAD Y DESPLAZAMIENTO INERCIAL CON LENIS INTEGRADO
     document.addEventListener("DOMContentLoaded", function () {
       
       // ==========================================
-      // 1. REPRODUCIR SMOOTH SCROLL (LENIS)
+      // 1. INICIALIZADOR DE DESPLAZAMIENTO INERCIAL LENIS
       // ==========================================
-      const script = document.createElement('script');
-      script.src = 'https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.34/dist/lenis.min.js';
-      script.onload = () => {
-        const lenis = new Lenis({
-          duration: 1.2,
-          easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          direction: 'vertical',
-          gestureDirection: 'vertical',
-          smooth: true,
-          mouseMultiplier: 1,
-          smoothTouch: false,
-          touchMultiplier: 2,
-          infinite: false,
-        });
+      const lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Curva de desaceleración exponencial (Apple feel)
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        mouseMultiplier: 1,
+        smoothTouch: false, // Conservar inercia nativa elástica de iOS/Android
+        touchMultiplier: 2,
+        infinite: false,
+      });
 
-        function raf(time) {
-          lenis.raf(time);
-          requestAnimationFrame(raf);
-        }
+      function raf(time) {
+        lenis.raf(time);
         requestAnimationFrame(raf);
+      }
 
-        if (isDesktop) {
-          lenis.on('scroll', (e) => {
-            const scrolled = e.scroll;
-            document.querySelector('.fine-lines').style.transform = `translate3d(0, ${scrolled * 0.05}px, 0)`;
-          });
-        }
-      };
-      document.head.appendChild(script);
+      requestAnimationFrame(raf);
+
+      // Sincronizar Lenis con los enlaces locales (#contacto)
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href');
+          const target = document.querySelector(targetId);
+          if (target) {
+            lenis.scrollTo(target, {
+              offset: -40,
+              duration: 1.5,
+              easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t))
+            });
+          }
+        });
+      });
 
       // ==========================================
-      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL
+      // 2. CONTROL DE MENÚ RESPONSIVO MÓVIL (BLANCO SÓLIDO Y COBERTURA TOTAL DE PANTALLA)
       // ==========================================
       const menuBtn = document.getElementById('mobile-menu-btn');
       const mobileMenu = document.getElementById('mobile-menu');
@@ -1153,6 +1050,8 @@
         e.stopPropagation();
         const isHidden = mobileMenu.classList.contains('hidden');
         if (isHidden) {
+          // Bloquear scroll de la página de fondo
+          document.body.style.overflow = 'hidden';
           mobileMenu.classList.remove('hidden');
           menuIcon.setAttribute('d', 'M6 18L18 6M6 6l12 12');
         } else {
@@ -1171,55 +1070,85 @@
       });
 
       function closeMobileMenu() {
+        document.body.style.overflow = ''; // Habilitar scroll nuevamente
         mobileMenu.classList.add('hidden');
         menuIcon.setAttribute('d', 'M4 6h16M4 12h16M4 18h16');
       }
 
       // ==========================================
-      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (DESKTOP ONLY)
+      // 3. MOTOR DE INTERACCIONES DE ALTO RENDIMIENTO (60 FPS - DESKTOP ONLY)
       // ==========================================
       const isDesktop = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
 
       if (isDesktop) {
         
-        // A. EFECTO MAGNÉTICO
+        // A. EFECTO MAGNÉTICO CON CONTROL V-SYNC (requestAnimationFrame)
         const magneticElements = document.querySelectorAll('.js-magnetic');
         
         magneticElements.forEach(el => {
+          let ticking = false;
+
           el.addEventListener('mousemove', function (e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left - rect.width / 2;
-            const y = e.clientY - rect.top - rect.height / 2;
-            this.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                const rect = el.getBoundingClientRect();
+                const x = e.clientX - rect.left - rect.width / 2;
+                const y = e.clientY - rect.top - rect.height / 2;
+                el.style.transform = `translate3d(${x * 0.3}px, ${y * 0.3}px, 0)`;
+                ticking = false;
+              });
+              ticking = true;
+            }
           });
 
           el.addEventListener('mouseleave', function () {
-            this.style.transform = 'translate3d(0, 0, 0)';
+            window.requestAnimationFrame(() => {
+              el.style.transform = 'translate3d(0, 0, 0)';
+            });
           });
         });
 
-        // B. EFECTO TILT 3D
+        // B. EFECTO TILT 3D CON CONTROL V-SYNC (requestAnimationFrame)
         const tiltCards = document.querySelectorAll('.js-tilt');
         
         tiltCards.forEach(card => {
+          let ticking = false;
+
           card.addEventListener('mousemove', function (e) {
-            const rect = this.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
-            
-            const xc = rect.width / 2;
-            const yc = rect.height / 2;
-            
-            const rotateX = ((yc - y) / yc) * 6;
-            const rotateY = ((x - xc) / xc) * 6;
-            
-            this.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.02, 1.015)`;
-            this.style.boxShadow = '0 20px 45px rgba(6, 33, 52, 0.08)';
+            if (!ticking) {
+              window.requestAnimationFrame(() => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const xc = rect.width / 2;
+                const yc = rect.height / 2;
+                
+                const rotateX = ((yc - y) / yc) * 6;
+                const rotateY = ((x - xc) / xc) * 6;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.015, 1.02, 1.015)`;
+                card.style.boxShadow = '0 20px 45px rgba(0, 28, 12, 0.08)'; // Sombra Verde-Negro calibrada
+                ticking = false;
+              });
+              ticking = true;
+            }
           });
 
           card.addEventListener('mouseleave', function () {
-            this.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-            this.style.boxShadow = '';
+            window.requestAnimationFrame(() => {
+              card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+              card.style.boxShadow = '';
+            });
+          });
+        });
+
+        // C. PARALLAX ASOCIADO AL LOOP DE RENDERING DE LENIS
+        lenis.on('scroll', (e) => {
+          const scrolled = e.scroll;
+          // Desplazamiento de la retícula trasera acoplado a la aceleración
+          window.requestAnimationFrame(() => {
+            document.querySelector('.fine-lines').style.transform = `translate3d(0, ${scrolled * 0.05}px, 0)`;
           });
         });
       }
